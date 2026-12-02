@@ -1,7 +1,7 @@
 {
   "trailingStops": {},
   "dailyTrades": 0,
-  "dailyDate": "2026-12-01",
+  "dailyDate": "2026-12-02",
   "openPositions": [
     "FIVE",
     "NVDA",
@@ -70,32 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-01T03:40:06.721Z",
+  "lastRun": "2026-12-02T11:31:56.479Z",
   "log": [
-    {
-      "time": "2026-11-06T19:49:52.507Z",
-      "type": "BUY",
-      "msg": "✓ ORDER PLACED: 14× FROG",
-      "detail": "ID 5f575386-1f81-4371-abfd-86c418dff0d4 | R:R 2.7:1 | risk $11.06"
-    },
-    {
-      "time": "2026-11-06T19:49:53.008Z",
-      "type": "BUY",
-      "msg": "Placing 73× FLY @ ~$20.49",
-      "detail": "gap 35.0% | risk $18.98 | SL $20.23 | TP $21.18 | R:R 2.7 | Hammer"
-    },
-    {
-      "time": "2026-11-06T19:49:53.068Z",
-      "type": "BUY",
-      "msg": "✓ ORDER PLACED: 73× FLY",
-      "detail": "ID e5eb5d90-00c9-49cf-a71b-05290ee88c72 | R:R 2.7:1 | risk $18.98"
-    },
-    {
-      "time": "2026-11-06T19:49:53.750Z",
-      "type": "INFO",
-      "msg": "Short screener — losers 50, kept 40",
-      "detail": "IRTC, DKNG, FIVN, AXON, HALO, BKD, TEAM, WK, NTRA, GMED"
-    },
     {
       "time": "2026-11-06T19:49:57.186Z",
       "type": "SIGNAL",
@@ -1268,6 +1244,30 @@
     },
     {
       "time": "2026-12-01T03:40:06.721Z",
+      "type": "INFO",
+      "msg": "Market closed or outside hours — no new entries",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-02T11:31:55.516Z",
+      "type": "INFO",
+      "msg": "New trading day — counter reset",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-02T11:31:55.747Z",
+      "type": "INFO",
+      "msg": "Account: $99707.54 | 0 positions | 0 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-02T11:31:55.815Z",
+      "type": "INFO",
+      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-02T11:31:56.479Z",
       "type": "INFO",
       "msg": "Market closed or outside hours — no new entries",
       "detail": ""
