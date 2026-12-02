@@ -70,26 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-02T11:31:56.479Z",
+  "lastRun": "2026-12-02T11:42:10.197Z",
   "log": [
-    {
-      "time": "2026-11-06T19:49:57.186Z",
-      "type": "SIGNAL",
-      "msg": "GMED — SHORT score 10 | gap -11.7% | relVol 3.9× | RSI 43",
-      "detail": ""
-    },
-    {
-      "time": "2026-11-06T19:50:08.322Z",
-      "type": "INFO",
-      "msg": "Short rejections (39)",
-      "detail": "IRTC: avgVol 0.7M < 1M  •  DKNG: price $18.20 < $20 (short floor)  •  FIVN: above VWAP (price $28.19 > VWAP $27.32) — not holding breakdown  •  AXON: above opening-range low (price $316.80 > ORL $310.00)  •  HALO: relVol 1.9× < 2.5× (todayVol 4.4M)  •  BKD: price $9.18 < $20 (short floor)  •  TEAM: relVol 1.8× < 2.5× (todayVol 5.3M)  •  WK: avgVol 0.8M < 1M  •  NTRA: relVol 2.1× < 2.5× (todayVol 3.8M)  •  CDLR: price $6.55 < $20 (short floor)  •  NMIH: avgVol 0.9M < 1M  •  MCHP: relVol 2.1× < 2.5× (todayVol 30.3M)"
-    },
-    {
-      "time": "2026-11-06T19:50:08.322Z",
-      "type": "INFO",
-      "msg": "Top short: GMED (score 10)",
-      "detail": ""
-    },
     {
       "time": "2026-11-06T19:50:08.322Z",
       "type": "SHORT",
@@ -1268,6 +1250,24 @@
     },
     {
       "time": "2026-12-02T11:31:56.479Z",
+      "type": "INFO",
+      "msg": "Market closed or outside hours — no new entries",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-02T11:42:09.597Z",
+      "type": "INFO",
+      "msg": "Account: $99707.54 | 0 positions | 0 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-02T11:42:09.644Z",
+      "type": "INFO",
+      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-02T11:42:10.196Z",
       "type": "INFO",
       "msg": "Market closed or outside hours — no new entries",
       "detail": ""
