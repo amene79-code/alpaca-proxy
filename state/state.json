@@ -3,7 +3,7 @@
     "QNT": {
       "side": "long",
       "entry": 54.43009948730469,
-      "high": 55.1,
+      "high": 55.71,
       "low": 54.43009948730469,
       "initialSl": 53.48,
       "sl": 53.48,
@@ -15,11 +15,23 @@
     "IONQ": {
       "side": "long",
       "entry": 33.685001373291016,
-      "high": 33.685001373291016,
+      "high": 34.175,
       "low": 33.685001373291016,
       "initialSl": 33.35,
-      "sl": 33.35,
+      "sl": 33.68,
       "tp": 34.57,
+      "slOrderId": null,
+      "tpOrderId": null,
+      "movedToBreakeven": true
+    },
+    "MSTR": {
+      "side": "short",
+      "entry": 70.41320037841797,
+      "high": 70.41320037841797,
+      "low": 70.41320037841797,
+      "initialSl": 70.94,
+      "sl": 70.94,
+      "tp": 68.84,
       "slOrderId": null,
       "tpOrderId": null,
       "movedToBreakeven": false
@@ -95,98 +107,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-03T18:15:32.732Z",
+  "lastRun": "2026-12-03T18:26:23.046Z",
   "log": [
-    {
-      "time": "2026-11-27T21:47:07.965Z",
-      "type": "INFO",
-      "msg": "Account: $99707.54 | 0 positions | 0 trades today",
-      "detail": ""
-    },
-    {
-      "time": "2026-11-27T21:47:07.987Z",
-      "type": "INFO",
-      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
-      "detail": ""
-    },
-    {
-      "time": "2026-11-27T21:47:08.162Z",
-      "type": "INFO",
-      "msg": "Market closed or outside hours — no new entries",
-      "detail": ""
-    },
-    {
-      "time": "2026-11-27T21:57:18.362Z",
-      "type": "INFO",
-      "msg": "Account: $99707.54 | 0 positions | 0 trades today",
-      "detail": ""
-    },
-    {
-      "time": "2026-11-27T21:57:18.405Z",
-      "type": "INFO",
-      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
-      "detail": ""
-    },
-    {
-      "time": "2026-11-27T21:57:18.616Z",
-      "type": "INFO",
-      "msg": "Market closed or outside hours — no new entries",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-01T03:29:50.311Z",
-      "type": "INFO",
-      "msg": "New trading day — counter reset",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-01T03:29:50.554Z",
-      "type": "INFO",
-      "msg": "Account: $99707.54 | 0 positions | 0 trades today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-01T03:29:50.626Z",
-      "type": "INFO",
-      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-01T03:29:51.169Z",
-      "type": "INFO",
-      "msg": "Market closed or outside hours — no new entries",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-01T03:40:06.364Z",
-      "type": "INFO",
-      "msg": "Account: $99707.54 | 0 positions | 0 trades today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-01T03:40:06.378Z",
-      "type": "INFO",
-      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-01T03:40:06.721Z",
-      "type": "INFO",
-      "msg": "Market closed or outside hours — no new entries",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-02T11:31:55.516Z",
-      "type": "INFO",
-      "msg": "New trading day — counter reset",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-02T11:31:55.747Z",
-      "type": "INFO",
-      "msg": "Account: $99707.54 | 0 positions | 0 trades today",
-      "detail": ""
-    },
     {
       "time": "2026-12-02T11:31:55.815Z",
       "type": "INFO",
@@ -1296,6 +1218,96 @@
       "type": "INFO",
       "msg": "SKIP VSXY — already traded today",
       "detail": ""
+    },
+    {
+      "time": "2026-12-03T18:25:56.373Z",
+      "type": "INFO",
+      "msg": "Account: $99690.32 | 2 positions | 4 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-03T18:25:57.587Z",
+      "type": "INFO",
+      "msg": "Screener raw — gainers 50, actives 50, kept 40",
+      "detail": "NTSK, IONQ, RGTI, QBTS, SNDK, NBIS, QNT, FFIV, LSCC, PANW"
+    },
+    {
+      "time": "2026-12-03T18:25:57.588Z",
+      "type": "INFO",
+      "msg": "Scanning 38 candidates",
+      "detail": "40 screener + 0 watchlist"
+    },
+    {
+      "time": "2026-12-03T18:25:57.746Z",
+      "type": "SIGNAL",
+      "msg": "NTSK — score 10 | gap 28.3% | relVol 2.7× | RSI 47",
+      "detail": "Hammer"
+    },
+    {
+      "time": "2026-12-03T18:26:09.672Z",
+      "type": "INFO",
+      "msg": "Rejections (37)",
+      "detail": "RGTI: price $11.89 < $15  •  QBTS: price $10.60 < $15  •  SNDK: relVol 0.9× < 2× (todayVol 102.3M)  •  NBIS: relVol 0.6× < 2× (todayVol 20.8M)  •  FFIV: avgVol 0.9M < 1M  •  LSCC: below VWAP (price $142.55 < VWAP $147.13)  •  PANW: relVol 1.4× < 2× (todayVol 11.8M)  •  ZS: relVol 1.2× < 2× (todayVol 4.7M)  •  BIIB: ATR 0.47% < 0.5%  •  RBRK: relVol 1.0× < 2× (todayVol 3.7M)  •  NET: relVol 1.5× < 2× (todayVol 6.5M)  •  CRWD: relVol 1.2× < 2× (todayVol 14.7M)"
+    },
+    {
+      "time": "2026-12-03T18:26:09.672Z",
+      "type": "INFO",
+      "msg": "Top signal: NTSK (score 10)",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-03T18:26:09.672Z",
+      "type": "INFO",
+      "msg": "SKIP NTSK — already traded today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-03T18:26:09.796Z",
+      "type": "INFO",
+      "msg": "Short screener — losers 50, kept 40",
+      "detail": "VSXY, MSTR, DXCM, HRL, COIN, CGON, BLSH, CRCL, MARA, DSGX"
+    },
+    {
+      "time": "2026-12-03T18:26:10.021Z",
+      "type": "SIGNAL",
+      "msg": "VSXY — SHORT score 9 | gap -25.2% | relVol 4.0× | RSI 24",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-03T18:26:10.372Z",
+      "type": "SIGNAL",
+      "msg": "MSTR — SHORT score 8 | gap -16.1% | relVol 2.5× | RSI 23",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-03T18:26:22.522Z",
+      "type": "INFO",
+      "msg": "Short rejections (38)",
+      "detail": "DXCM: relVol 2.4× < 2.5× (todayVol 9.7M)  •  HRL: price $19.40 < $20 (short floor)  •  COIN: relVol 1.8× < 2.5× (todayVol 16.2M)  •  CGON: relVol 0.9× < 2.5× (todayVol 2.2M)  •  BLSH: price $17.98 < $20 (short floor)  •  CRCL: relVol 1.6× < 2.5× (todayVol 16.5M)  •  MARA: price $5.91 < $20 (short floor)  •  DSGX: avgVol 0.4M < 1M  •  CRM: relVol 2.1× < 2.5× (todayVol 17.7M)  •  UNF: avgVol 0.3M < 1M  •  DOO: avgVol 0.2M < 1M  •  ABVX: relVol 0.6× < 2.5× (todayVol 1.1M)"
+    },
+    {
+      "time": "2026-12-03T18:26:22.522Z",
+      "type": "INFO",
+      "msg": "Top short: VSXY (score 9)",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-03T18:26:22.522Z",
+      "type": "INFO",
+      "msg": "SKIP VSXY — already traded today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-03T18:26:22.522Z",
+      "type": "SHORT",
+      "msg": "Placing SHORT 14× MSTR @ ~$70.41",
+      "detail": "gap -16.1% | risk $7.38 | SL $70.94 | TP $68.84 | R:R 3.0"
+    },
+    {
+      "time": "2026-12-03T18:26:22.545Z",
+      "type": "SHORT",
+      "msg": "✓ SHORT PLACED: 14× MSTR",
+      "detail": "ID c742bc2e-e9d0-42b3-8325-156bd72f6b66 | R:R 3.0:1 | risk $7.38 | real bracket stop @ $70.94"
     }
   ],
   "tradedToday": [
@@ -1304,8 +1316,9 @@
     "QNT",
     "IONQ"
   ],
-  "shortDailyTrades": 1,
+  "shortDailyTrades": 2,
   "shortTradedToday": [
-    "VSXY"
+    "VSXY",
+    "MSTR"
   ]
 }
