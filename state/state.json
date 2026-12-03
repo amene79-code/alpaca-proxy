@@ -1,7 +1,7 @@
 {
   "trailingStops": {},
   "dailyTrades": 0,
-  "dailyDate": "2026-12-02",
+  "dailyDate": "2026-12-03",
   "openPositions": [
     "FIVE",
     "NVDA",
@@ -70,62 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-02T11:42:10.197Z",
+  "lastRun": "2026-12-03T15:34:31.681Z",
   "log": [
-    {
-      "time": "2026-11-06T19:50:08.322Z",
-      "type": "SHORT",
-      "msg": "Placing SHORT 13× GMED @ ~$71.90",
-      "detail": "gap -11.7% | risk $4.75 | SL $72.27 | TP $70.8 | R:R 3.0"
-    },
-    {
-      "time": "2026-11-06T19:50:08.505Z",
-      "type": "SHORT",
-      "msg": "✓ SHORT PLACED: 13× GMED",
-      "detail": "ID cf0318dd-f649-4af0-802f-9905a87858fe | R:R 3.0:1 | risk $4.75 | real bracket stop @ $72.27"
-    },
-    {
-      "time": "2026-11-06T20:00:22.421Z",
-      "type": "INFO",
-      "msg": "Account: $99686.87 | 3 positions | 2 trades today",
-      "detail": ""
-    },
-    {
-      "time": "2026-11-06T20:00:23.430Z",
-      "type": "INFO",
-      "msg": "Screener raw — gainers 50, actives 50, kept 40",
-      "detail": "IONQ, IREN, ONDS, CIFR, RIOT, WULF, FROG, FLY, KRMN, LASR"
-    },
-    {
-      "time": "2026-11-06T20:00:23.430Z",
-      "type": "INFO",
-      "msg": "Scanning 38 candidates",
-      "detail": "40 screener + 0 watchlist"
-    },
-    {
-      "time": "2026-11-06T20:00:35.527Z",
-      "type": "INFO",
-      "msg": "Rejections (38)",
-      "detail": "IONQ: relVol 1.2× < 2× (todayVol 28.2M)  •  IREN: relVol 1.4× < 2× (todayVol 90.7M)  •  ONDS: price $5.41 < $15  •  CIFR: price $6.44 < $15  •  RIOT: relVol 1.4× < 2× (todayVol 34.0M)  •  WULF: price $11.20 < $15  •  KRMN: relVol 1.8× < 2× (todayVol 6.1M)  •  LASR: relVol 1.7× < 2× (todayVol 1.8M)  •  TMDX: relVol 1.9× < 2× (todayVol 2.0M)  •  OKLO: relVol 1.9× < 2× (todayVol 19.3M)  •  INFQ: price $9.05 < $15  •  RGTI: price $11.81 < $15"
-    },
-    {
-      "time": "2026-11-06T20:00:35.527Z",
-      "type": "INFO",
-      "msg": "No signals meeting criteria",
-      "detail": ""
-    },
-    {
-      "time": "2026-11-06T20:00:35.634Z",
-      "type": "INFO",
-      "msg": "Short screener — losers 50, kept 40",
-      "detail": "IRTC, DKNG, AXON, FIVN, HALO, TEAM, WK, BKD, NTRA, GMED"
-    },
-    {
-      "time": "2026-11-06T20:00:48.534Z",
-      "type": "INFO",
-      "msg": "Short rejections (39)",
-      "detail": "IRTC: avgVol 0.7M < 1M  •  DKNG: price $18.11 < $20 (short floor)  •  AXON: above opening-range low (price $317.10 > ORL $310.00)  •  FIVN: above VWAP (price $28.37 > VWAP $27.34) — not holding breakdown  •  HALO: relVol 1.9× < 2.5× (todayVol 4.4M)  •  TEAM: relVol 1.8× < 2.5× (todayVol 5.5M)  •  WK: avgVol 0.8M < 1M  •  BKD: price $9.26 < $20 (short floor)  •  NTRA: relVol 2.1× < 2.5× (todayVol 4.0M)  •  CDLR: price $6.59 < $20 (short floor)  •  NMIH: avgVol 0.9M < 1M  •  MCHP: relVol 2.2× < 2.5× (todayVol 31.1M)"
-    },
     {
       "time": "2026-11-06T20:00:48.534Z",
       "type": "INFO",
@@ -1270,6 +1216,60 @@
       "time": "2026-12-02T11:42:10.196Z",
       "type": "INFO",
       "msg": "Market closed or outside hours — no new entries",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-03T15:34:01.342Z",
+      "type": "INFO",
+      "msg": "New trading day — counter reset",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-03T15:34:01.569Z",
+      "type": "INFO",
+      "msg": "Account: $99707.54 | 0 positions | 0 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-03T15:34:02.618Z",
+      "type": "INFO",
+      "msg": "Screener raw — gainers 50, actives 50, kept 40",
+      "detail": "NTSK, IONQ, QBTS, INFQ, RGTI, CRWD, LSCC, QNT, PANW, FFIV"
+    },
+    {
+      "time": "2026-12-03T15:34:02.618Z",
+      "type": "INFO",
+      "msg": "Scanning 40 candidates",
+      "detail": "40 screener + 0 watchlist"
+    },
+    {
+      "time": "2026-12-03T15:34:17.280Z",
+      "type": "INFO",
+      "msg": "Rejections (40)",
+      "detail": "NTSK: relVol 1.7× < 2× (todayVol 12.3M)  •  IONQ: relVol 1.3× < 2× (todayVol 33.9M)  •  QBTS: price $10.80 < $15  •  INFQ: price $10.54 < $15  •  RGTI: price $11.88 < $15  •  CRWD: relVol 0.7× < 2× (todayVol 8.8M)  •  LSCC: relVol 1.4× < 2× (todayVol 3.6M)  •  QNT: relVol 1.5× < 2× (todayVol 4.8M)  •  PANW: relVol 0.8× < 2× (todayVol 6.8M)  •  FFIV: avgVol 0.8M < 1M  •  SAIC: avgVol 0.4M < 1M  •  BIIB: relVol 1.7× < 2× (todayVol 1.9M)"
+    },
+    {
+      "time": "2026-12-03T15:34:17.280Z",
+      "type": "INFO",
+      "msg": "No signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-03T15:34:17.442Z",
+      "type": "INFO",
+      "msg": "Short screener — losers 50, kept 40",
+      "detail": "VSXY, DXCM, HRL, MSTR, CRM, CGON, DSGX, COIN, MARA, CUBI"
+    },
+    {
+      "time": "2026-12-03T15:34:31.681Z",
+      "type": "INFO",
+      "msg": "Short rejections (40)",
+      "detail": "VSXY: relVol 2.2× < 2.5× (todayVol 3.6M)  •  DXCM: relVol 1.4× < 2.5× (todayVol 5.3M)  •  HRL: price $18.83 < $20 (short floor)  •  MSTR: relVol 1.7× < 2.5× (todayVol 40.4M)  •  CRM: relVol 1.2× < 2.5× (todayVol 9.8M)  •  CGON: net up over ~5d ($84.71→$85.71) — no short into uptrend  •  DSGX: avgVol 0.4M < 1M  •  COIN: relVol 1.1× < 2.5× (todayVol 10.1M)  •  MARA: price $5.94 < $20 (short floor)  •  CUBI: avgVol 0.2M < 1M  •  BLSH: price $18.54 < $20 (short floor)  •  HUBS: relVol 0.2× < 2.5× (todayVol 0.3M)"
+    },
+    {
+      "time": "2026-12-03T15:34:31.681Z",
+      "type": "INFO",
+      "msg": "No short signals meeting criteria",
       "detail": ""
     }
   ],
