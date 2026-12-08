@@ -70,26 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-08T02:55:24.558Z",
+  "lastRun": "2026-12-08T23:53:15.376Z",
   "log": [
-    {
-      "time": "2026-12-03T18:26:22.522Z",
-      "type": "INFO",
-      "msg": "SKIP VSXY — already traded today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T18:26:22.522Z",
-      "type": "SHORT",
-      "msg": "Placing SHORT 14× MSTR @ ~$70.41",
-      "detail": "gap -16.1% | risk $7.38 | SL $70.94 | TP $68.84 | R:R 3.0"
-    },
-    {
-      "time": "2026-12-03T18:26:22.545Z",
-      "type": "SHORT",
-      "msg": "✓ SHORT PLACED: 14× MSTR",
-      "detail": "ID c742bc2e-e9d0-42b3-8325-156bd72f6b66 | R:R 3.0:1 | risk $7.38 | real bracket stop @ $70.94"
-    },
     {
       "time": "2026-12-03T18:36:37.911Z",
       "type": "INFO",
@@ -1268,6 +1250,24 @@
     },
     {
       "time": "2026-12-08T02:55:24.558Z",
+      "type": "INFO",
+      "msg": "Market closed or outside hours — no new entries",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-08T23:53:15.098Z",
+      "type": "INFO",
+      "msg": "Account: $99732.82 | 0 positions | 0 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-08T23:53:15.144Z",
+      "type": "INFO",
+      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-08T23:53:15.376Z",
       "type": "INFO",
       "msg": "Market closed or outside hours — no new entries",
       "detail": ""
