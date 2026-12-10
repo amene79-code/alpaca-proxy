@@ -70,26 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-10T03:53:54.048Z",
+  "lastRun": "2026-12-10T04:04:06.522Z",
   "log": [
-    {
-      "time": "2026-12-03T18:36:52.182Z",
-      "type": "SIGNAL",
-      "msg": "VSXY — SHORT score 9 | gap -25.9% | relVol 4.1× | RSI 15",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T18:37:05.017Z",
-      "type": "INFO",
-      "msg": "Short rejections (38)",
-      "detail": "DXCM: relVol 2.4× < 2.5× (todayVol 9.8M)  •  HRL: price $19.38 < $20 (short floor)  •  COIN: relVol 1.8× < 2.5× (todayVol 16.5M)  •  CGON: relVol 0.9× < 2.5× (todayVol 2.2M)  •  BLSH: price $17.91 < $20 (short floor)  •  CRCL: relVol 1.6× < 2.5× (todayVol 16.8M)  •  MARA: price $5.84 < $20 (short floor)  •  DSGX: avgVol 0.4M < 1M  •  UNF: avgVol 0.3M < 1M  •  GLXY: price $11.60 < $20 (short floor)  •  CRM: relVol 2.2× < 2.5× (todayVol 17.9M)  •  DOO: avgVol 0.2M < 1M"
-    },
-    {
-      "time": "2026-12-03T18:37:05.017Z",
-      "type": "INFO",
-      "msg": "Top short: VSXY (score 9)",
-      "detail": ""
-    },
     {
       "time": "2026-12-03T18:37:05.017Z",
       "type": "INFO",
@@ -1268,6 +1250,24 @@
     },
     {
       "time": "2026-12-10T03:53:54.048Z",
+      "type": "INFO",
+      "msg": "Market closed or outside hours — no new entries",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-10T04:04:06.188Z",
+      "type": "INFO",
+      "msg": "Account: $99732.82 | 0 positions | 0 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-10T04:04:06.258Z",
+      "type": "INFO",
+      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-10T04:04:06.522Z",
       "type": "INFO",
       "msg": "Market closed or outside hours — no new entries",
       "detail": ""
