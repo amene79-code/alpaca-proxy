@@ -1,7 +1,7 @@
 {
   "trailingStops": {},
   "dailyTrades": 0,
-  "dailyDate": "2026-12-11",
+  "dailyDate": "2026-12-12",
   "openPositions": [
     "FIVE",
     "NVDA",
@@ -70,32 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-11T06:32:15.381Z",
+  "lastRun": "2026-12-12T06:19:33.598Z",
   "log": [
-    {
-      "time": "2026-12-03T18:48:14.327Z",
-      "type": "INFO",
-      "msg": "Top signal: IONQ (score 15)",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T18:48:14.327Z",
-      "type": "INFO",
-      "msg": "SKIP IONQ — already traded today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T18:48:14.327Z",
-      "type": "INFO",
-      "msg": "SKIP NTSK — already traded today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T18:48:14.478Z",
-      "type": "INFO",
-      "msg": "Short screener — losers 50, kept 40",
-      "detail": "VSXY, MSTR, DXCM, HRL, BLSH, COIN, CGON, CRCL, MARA, DSGX"
-    },
     {
       "time": "2026-12-03T18:48:14.854Z",
       "type": "SIGNAL",
@@ -1268,6 +1244,30 @@
     },
     {
       "time": "2026-12-11T06:32:15.381Z",
+      "type": "INFO",
+      "msg": "Market closed or outside hours — no new entries",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-12T06:19:32.966Z",
+      "type": "INFO",
+      "msg": "New trading day — counter reset",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-12T06:19:33.198Z",
+      "type": "INFO",
+      "msg": "Account: $99732.82 | 0 positions | 0 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-12T06:19:33.267Z",
+      "type": "INFO",
+      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-12T06:19:33.598Z",
       "type": "INFO",
       "msg": "Market closed or outside hours — no new entries",
       "detail": ""
