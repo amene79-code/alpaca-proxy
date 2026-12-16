@@ -70,26 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-16T06:18:37.577Z",
+  "lastRun": "2026-12-16T06:28:49.906Z",
   "log": [
-    {
-      "time": "2026-12-03T18:58:57.879Z",
-      "type": "INFO",
-      "msg": "SKIP QNT — already traded today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T18:58:58.034Z",
-      "type": "INFO",
-      "msg": "Short screener — losers 50, kept 40",
-      "detail": "VSXY, MSTR, DXCM, HRL, CGON, COIN, BLSH, CRCL, MARA, DSGX"
-    },
-    {
-      "time": "2026-12-03T18:58:58.497Z",
-      "type": "SIGNAL",
-      "msg": "VSXY — SHORT score 10 | gap -25.3% | relVol 4.2× | RSI 44",
-      "detail": ""
-    },
     {
       "time": "2026-12-03T18:59:12.311Z",
       "type": "INFO",
@@ -1268,6 +1250,24 @@
     },
     {
       "time": "2026-12-16T06:18:37.577Z",
+      "type": "INFO",
+      "msg": "Market closed or outside hours — no new entries",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-16T06:28:49.795Z",
+      "type": "INFO",
+      "msg": "Account: $99732.82 | 0 positions | 0 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-16T06:28:49.805Z",
+      "type": "INFO",
+      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-16T06:28:49.906Z",
       "type": "INFO",
       "msg": "Market closed or outside hours — no new entries",
       "detail": ""
