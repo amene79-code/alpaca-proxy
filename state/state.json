@@ -70,56 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-17T19:15:21.507Z",
+  "lastRun": "2026-12-17T19:25:55.337Z",
   "log": [
-    {
-      "time": "2026-12-03T19:42:13.880Z",
-      "type": "INFO",
-      "msg": "Short rejections (38)",
-      "detail": "DXCM: above opening-range low (price $71.90 > ORL $71.13)  •  HRL: price $19.41 < $20 (short floor)  •  BLSH: price $17.59 < $20 (short floor)  •  COIN: relVol 2.0× < 2.5× (todayVol 18.7M)  •  CRCL: relVol 1.8× < 2.5× (todayVol 18.9M)  •  CGON: relVol 1.1× < 2.5× (todayVol 2.6M)  •  MARA: price $5.77 < $20 (short floor)  •  DOO: avgVol 0.2M < 1M  •  GLXY: price $11.53 < $20 (short floor)  •  FIGR: relVol 0.8× < 2.5× (todayVol 3.7M)  •  DSGX: avgVol 0.4M < 1M  •  UNF: avgVol 0.3M < 1M"
-    },
-    {
-      "time": "2026-12-03T19:42:13.881Z",
-      "type": "INFO",
-      "msg": "Top short: VSXY (score 9)",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T19:42:13.881Z",
-      "type": "INFO",
-      "msg": "SKIP VSXY — already traded today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T19:52:34.807Z",
-      "type": "INFO",
-      "msg": "Account: $99747.61 | 1 positions | 4 trades today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T19:52:35.800Z",
-      "type": "INFO",
-      "msg": "Screener raw — gainers 50, actives 50, kept 40",
-      "detail": "NTSK, IONQ, RGTI, QBTS, SNDK, NBIS, QNT, FFIV, SAIL, RBRK"
-    },
-    {
-      "time": "2026-12-03T19:52:35.801Z",
-      "type": "INFO",
-      "msg": "Scanning 40 candidates",
-      "detail": "40 screener + 0 watchlist"
-    },
-    {
-      "time": "2026-12-03T19:52:35.931Z",
-      "type": "SIGNAL",
-      "msg": "NTSK — score 11 | gap 28.3% | relVol 3.0× | RSI 44",
-      "detail": "Bullish Engulfing"
-    },
-    {
-      "time": "2026-12-03T19:52:36.260Z",
-      "type": "SIGNAL",
-      "msg": "IONQ — score 13 | gap 19.7% | relVol 2.4× | RSI 35",
-      "detail": "Hammer, Bullish Engulfing"
-    },
     {
       "time": "2026-12-03T19:52:37.644Z",
       "type": "SIGNAL",
@@ -1268,6 +1220,54 @@
     },
     {
       "time": "2026-12-17T19:15:21.507Z",
+      "type": "INFO",
+      "msg": "No short signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-17T19:25:39.196Z",
+      "type": "INFO",
+      "msg": "Account: $99712.40 | 0 positions | 1 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-17T19:25:39.763Z",
+      "type": "INFO",
+      "msg": "Screener raw — gainers 50, actives 50, kept 40",
+      "detail": "BMNR, MRNA, NVDA, CIFR, AMD, AGLT, NBIS, SKYD, MSTR, IREN"
+    },
+    {
+      "time": "2026-12-17T19:25:39.763Z",
+      "type": "INFO",
+      "msg": "Scanning 40 candidates",
+      "detail": "40 screener + 0 watchlist"
+    },
+    {
+      "time": "2026-12-17T19:25:52.477Z",
+      "type": "INFO",
+      "msg": "Rejections (40)",
+      "detail": "BMNR: price $12.31 < $15  •  MRNA: below VWAP (price $253.46 < VWAP $262.57)  •  NVDA: relVol 0.8× < 2× (todayVol 263.0M)  •  CIFR: price $7.36 < $15  •  AMD: relVol 0.6× < 2× (todayVol 18.7M)  •  AGLT: price $12.51 < $15  •  NBIS: relVol 0.7× < 2× (todayVol 20.6M)  •  SKYD: price $8.36 < $15  •  MSTR: relVol 0.7× < 2× (todayVol 24.5M)  •  IREN: price $13.43 < $15  •  GLXY: price $10.30 < $15  •  MRVL: relVol 0.7× < 2× (todayVol 19.6M)"
+    },
+    {
+      "time": "2026-12-17T19:25:52.477Z",
+      "type": "INFO",
+      "msg": "No signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-17T19:25:52.573Z",
+      "type": "INFO",
+      "msg": "Short screener — losers 35, kept 8",
+      "detail": "GRAL, PPC, JBS, WIX, LEN, FA, ORKA, HTHT"
+    },
+    {
+      "time": "2026-12-17T19:25:55.336Z",
+      "type": "INFO",
+      "msg": "Short rejections (8)",
+      "detail": "GRAL: avgVol 0.9M < 1M  •  PPC: avgVol 0.9M < 1M  •  JBS: price $12.98 < $20 (short floor)  •  WIX: avgVol 0.8M < 1M  •  LEN: relVol 2.4× < 2.5× (todayVol 11.2M)  •  FA: relVol 1.3× < 2.5× (todayVol 2.3M)  •  ORKA: net up over ~5d ($94.72→$116.69) — no short into uptrend  •  HTHT: relVol 0.6× < 2.5× (todayVol 1.3M)"
+    },
+    {
+      "time": "2026-12-17T19:25:55.336Z",
       "type": "INFO",
       "msg": "No short signals meeting criteria",
       "detail": ""
