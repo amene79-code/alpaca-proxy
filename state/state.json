@@ -83,26 +83,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-17T20:29:18.212Z",
+  "lastRun": "2026-12-17T22:12:17.438Z",
   "log": [
-    {
-      "time": "2026-12-03T20:24:49.612Z",
-      "type": "SIGNAL",
-      "msg": "BIIB — score 12 | gap 16.7% | relVol 3.5× | RSI 66",
-      "detail": "Hammer"
-    },
-    {
-      "time": "2026-12-03T20:24:59.474Z",
-      "type": "INFO",
-      "msg": "Rejections (36)",
-      "detail": "RGTI: price $11.84 < $15  •  NBIS: relVol 0.7× < 2× (todayVol 25.7M)  •  SNDK: relVol 1.0× < 2× (todayVol 126.0M)  •  QBTS: price $10.40 < $15  •  FFIV: avgVol 0.9M < 1M  •  LSCC: below VWAP (price $142.65 < VWAP $146.04)  •  SAIL: relVol 1.5× < 2× (todayVol 7.6M)  •  RBRK: relVol 1.2× < 2× (todayVol 4.6M)  •  LYCA: avgVol 0.3M < 1M  •  NET: relVol 1.8× < 2× (todayVol 8.3M)  •  PANW: relVol 1.7× < 2× (todayVol 14.8M)  •  ZS: relVol 1.4× < 2× (todayVol 5.4M)"
-    },
-    {
-      "time": "2026-12-03T20:24:59.475Z",
-      "type": "INFO",
-      "msg": "Top signal: IONQ (score 12)",
-      "detail": ""
-    },
     {
       "time": "2026-12-03T20:24:59.475Z",
       "type": "INFO",
@@ -1283,6 +1265,24 @@
       "time": "2026-12-17T20:29:18.212Z",
       "type": "INFO",
       "msg": "No short signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-17T22:12:16.657Z",
+      "type": "INFO",
+      "msg": "Account: $99709.02 | 1 positions | 2 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-17T22:12:16.667Z",
+      "type": "INFO",
+      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-17T22:12:17.438Z",
+      "type": "INFO",
+      "msg": "Market closed or outside hours — no new entries",
       "detail": ""
     }
   ],
