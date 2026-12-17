@@ -83,56 +83,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-17T20:18:30.564Z",
+  "lastRun": "2026-12-17T20:29:18.212Z",
   "log": [
-    {
-      "time": "2026-12-03T20:14:28.779Z",
-      "type": "INFO",
-      "msg": "Top short: VSXY (score 9)",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T20:14:28.779Z",
-      "type": "INFO",
-      "msg": "SKIP VSXY — already traded today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T20:24:45.087Z",
-      "type": "INFO",
-      "msg": "Account: $99732.99 | 0 positions | 4 trades today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T20:24:45.606Z",
-      "type": "INFO",
-      "msg": "Screener raw — gainers 50, actives 50, kept 40",
-      "detail": "NTSK, IONQ, RGTI, NBIS, SNDK, QBTS, QNT, FFIV, LSCC, SAIL"
-    },
-    {
-      "time": "2026-12-03T20:24:45.606Z",
-      "type": "INFO",
-      "msg": "Scanning 40 candidates",
-      "detail": "40 screener + 0 watchlist"
-    },
-    {
-      "time": "2026-12-03T20:24:45.772Z",
-      "type": "SIGNAL",
-      "msg": "NTSK — score 9 | gap 29.5% | relVol 3.1× | RSI 49",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T20:24:46.156Z",
-      "type": "SIGNAL",
-      "msg": "IONQ — score 12 | gap 19.9% | relVol 2.6× | RSI 49",
-      "detail": "Bullish Engulfing"
-    },
-    {
-      "time": "2026-12-03T20:24:47.768Z",
-      "type": "SIGNAL",
-      "msg": "QNT — score 8 | gap 27.0% | relVol 3.1× | RSI 44",
-      "detail": ""
-    },
     {
       "time": "2026-12-03T20:24:49.612Z",
       "type": "SIGNAL",
@@ -1281,6 +1233,54 @@
     },
     {
       "time": "2026-12-17T20:18:30.564Z",
+      "type": "INFO",
+      "msg": "No short signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-17T20:29:00.164Z",
+      "type": "INFO",
+      "msg": "Account: $99719.16 | 1 positions | 2 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-17T20:29:02.125Z",
+      "type": "INFO",
+      "msg": "Screener raw — gainers 50, actives 50, kept 40",
+      "detail": "BMNR, NVDA, CIFR, MRNA, IONQ, AMD, NBIS, MRVL, AGLT, CRDO"
+    },
+    {
+      "time": "2026-12-17T20:29:02.125Z",
+      "type": "INFO",
+      "msg": "Scanning 39 candidates",
+      "detail": "40 screener + 0 watchlist"
+    },
+    {
+      "time": "2026-12-17T20:29:14.645Z",
+      "type": "INFO",
+      "msg": "Rejections (39)",
+      "detail": "BMNR: price $12.48 < $15  •  NVDA: relVol 0.9× < 2× (todayVol 293.9M)  •  CIFR: price $7.39 < $15  •  MRNA: below VWAP (price $247.00 < VWAP $261.48)  •  IONQ: relVol 0.7× < 2× (todayVol 20.6M)  •  AMD: relVol 0.6× < 2× (todayVol 21.3M)  •  NBIS: relVol 0.8× < 2× (todayVol 22.0M)  •  MRVL: relVol 0.8× < 2× (todayVol 22.0M)  •  AGLT: price $12.57 < $15  •  CRDO: relVol 0.9× < 2× (todayVol 8.4M)  •  GLXY: price $10.44 < $15  •  SKYD: price $8.40 < $15"
+    },
+    {
+      "time": "2026-12-17T20:29:14.645Z",
+      "type": "INFO",
+      "msg": "No signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-17T20:29:14.747Z",
+      "type": "INFO",
+      "msg": "Short screener — losers 36, kept 10",
+      "detail": "GRAL, FA, JBS, CAR, PPC, SPOT, TGLS, LEN, SPHR, HTHT"
+    },
+    {
+      "time": "2026-12-17T20:29:18.212Z",
+      "type": "INFO",
+      "msg": "Short rejections (10)",
+      "detail": "GRAL: avgVol 0.9M < 1M  •  FA: relVol 1.5× < 2.5× (todayVol 2.7M)  •  JBS: price $13.02 < $20 (short floor)  •  CAR: avgVol 0.4M < 1M  •  PPC: avgVol 1.0M < 1M  •  SPOT: relVol 1.4× < 2.5× (todayVol 1.8M)  •  TGLS: avgVol 0.9M < 1M  •  LEN: above opening-range low (price $66.73 > ORL $64.21)  •  SPHR: avgVol 0.8M < 1M  •  HTHT: relVol 0.7× < 2.5× (todayVol 1.4M)"
+    },
+    {
+      "time": "2026-12-17T20:29:18.212Z",
       "type": "INFO",
       "msg": "No short signals meeting criteria",
       "detail": ""
