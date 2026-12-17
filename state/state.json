@@ -1,18 +1,5 @@
 {
-  "trailingStops": {
-    "MRNA": {
-      "side": "long",
-      "entry": 268.20001220703125,
-      "high": 268.20001220703125,
-      "low": 268.20001220703125,
-      "initialSl": 264.52,
-      "sl": 264.52,
-      "tp": 278.01,
-      "slOrderId": null,
-      "tpOrderId": null,
-      "movedToBreakeven": false
-    }
-  },
+  "trailingStops": {},
   "dailyTrades": 1,
   "dailyDate": "2026-12-17",
   "openPositions": [
@@ -83,68 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-17T18:22:22.064Z",
+  "lastRun": "2026-12-17T18:33:00.178Z",
   "log": [
-    {
-      "time": "2026-12-03T19:20:36.122Z",
-      "type": "INFO",
-      "msg": "Rejections (36)",
-      "detail": "RGTI: price $12.01 < $15  •  QBTS: price $10.59 < $15  •  NBIS: relVol 0.7× < 2× (todayVol 23.2M)  •  SNDK: relVol 0.9× < 2× (todayVol 113.0M)  •  FFIV: avgVol 0.9M < 1M  •  RBRK: relVol 1.1× < 2× (todayVol 4.1M)  •  PANW: relVol 1.5× < 2× (todayVol 13.2M)  •  SAIL: relVol 1.2× < 2× (todayVol 5.9M)  •  NET: relVol 1.6× < 2× (todayVol 7.3M)  •  LSCC: below VWAP (price $141.37 < VWAP $146.64)  •  ZS: relVol 1.3× < 2× (todayVol 5.0M)  •  CRWD: relVol 1.3× < 2× (todayVol 15.8M)"
-    },
-    {
-      "time": "2026-12-03T19:20:36.122Z",
-      "type": "INFO",
-      "msg": "Top signal: NTSK (score 12)",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T19:20:36.122Z",
-      "type": "INFO",
-      "msg": "SKIP NTSK — already traded today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T19:20:36.122Z",
-      "type": "INFO",
-      "msg": "SKIP QNT — already traded today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T19:20:36.122Z",
-      "type": "INFO",
-      "msg": "SKIP IONQ — already traded today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T19:20:36.122Z",
-      "type": "INFO",
-      "msg": "SKIP BIIB — already traded today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T19:20:36.270Z",
-      "type": "INFO",
-      "msg": "Short screener — losers 50, kept 40",
-      "detail": "VSXY, MSTR, DXCM, HRL, BLSH, COIN, CRCL, CGON, MARA, DOO"
-    },
-    {
-      "time": "2026-12-03T19:20:36.682Z",
-      "type": "SIGNAL",
-      "msg": "VSXY — SHORT score 10 | gap -26.1% | relVol 4.4× | RSI 36",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T19:20:50.701Z",
-      "type": "INFO",
-      "msg": "Short rejections (38)",
-      "detail": "DXCM: above VWAP (price $72.45 > VWAP $72.39) — not holding breakdown  •  HRL: price $19.33 < $20 (short floor)  •  BLSH: price $17.65 < $20 (short floor)  •  COIN: relVol 2.0× < 2.5× (todayVol 18.1M)  •  CRCL: relVol 1.8× < 2.5× (todayVol 18.4M)  •  CGON: net up over ~5d ($84.71→$85.24) — no short into uptrend  •  MARA: price $5.82 < $20 (short floor)  •  DOO: avgVol 0.2M < 1M  •  DSGX: avgVol 0.4M < 1M  •  UNF: avgVol 0.3M < 1M  •  CUBI: avgVol 0.3M < 1M  •  GLXY: price $11.61 < $20 (short floor)"
-    },
-    {
-      "time": "2026-12-03T19:20:50.701Z",
-      "type": "INFO",
-      "msg": "Top short: VSXY (score 10)",
-      "detail": ""
-    },
     {
       "time": "2026-12-03T19:20:50.701Z",
       "type": "INFO",
@@ -1281,6 +1208,66 @@
     },
     {
       "time": "2026-12-17T18:22:22.064Z",
+      "type": "INFO",
+      "msg": "No short signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-17T18:32:44.058Z",
+      "type": "INFO",
+      "msg": "Account: $99712.40 | 0 positions | 1 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-17T18:32:44.648Z",
+      "type": "INFO",
+      "msg": "Screener raw — gainers 50, actives 50, kept 40",
+      "detail": "MRNA, BMNR, NVDA, CIFR, MSTR, AMD, AGLT, MRVL, IREN, KMX"
+    },
+    {
+      "time": "2026-12-17T18:32:44.648Z",
+      "type": "INFO",
+      "msg": "Scanning 40 candidates",
+      "detail": "40 screener + 0 watchlist"
+    },
+    {
+      "time": "2026-12-17T18:32:44.845Z",
+      "type": "SIGNAL",
+      "msg": "MRNA — score 8 | gap 20.4% | relVol 2.7× | RSI 41",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-17T18:32:57.701Z",
+      "type": "INFO",
+      "msg": "Rejections (39)",
+      "detail": "BMNR: price $12.32 < $15  •  NVDA: relVol 0.7× < 2× (todayVol 235.0M)  •  CIFR: price $7.36 < $15  •  MSTR: relVol 0.6× < 2× (todayVol 22.1M)  •  AMD: relVol 0.5× < 2× (todayVol 16.8M)  •  AGLT: price $12.65 < $15  •  MRVL: relVol 0.6× < 2× (todayVol 17.9M)  •  IREN: price $13.48 < $15  •  KMX: relVol 1.6× < 2× (todayVol 3.9M)  •  ALAB: relVol 0.5× < 2× (todayVol 2.7M)  •  NBIS: relVol 0.7× < 2× (todayVol 18.3M)  •  SITM: relVol 0.6× < 2× (todayVol 1.1M)"
+    },
+    {
+      "time": "2026-12-17T18:32:57.701Z",
+      "type": "INFO",
+      "msg": "Top signal: MRNA (score 8)",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-17T18:32:57.701Z",
+      "type": "INFO",
+      "msg": "SKIP MRNA — already traded today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-17T18:32:57.807Z",
+      "type": "INFO",
+      "msg": "Short screener — losers 23, kept 7",
+      "detail": "GRAL, FA, PPC, WIX, JBS, SPHR, SPOT"
+    },
+    {
+      "time": "2026-12-17T18:33:00.178Z",
+      "type": "INFO",
+      "msg": "Short rejections (7)",
+      "detail": "GRAL: avgVol 0.8M < 1M  •  FA: price $20.00 < $20 (short floor)  •  PPC: avgVol 0.9M < 1M  •  WIX: avgVol 0.8M < 1M  •  JBS: price $13.06 < $20 (short floor)  •  SPHR: avgVol 0.8M < 1M  •  SPOT: relVol 1.1× < 2.5× (todayVol 1.4M)"
+    },
+    {
+      "time": "2026-12-17T18:33:00.178Z",
       "type": "INFO",
       "msg": "No short signals meeting criteria",
       "detail": ""
