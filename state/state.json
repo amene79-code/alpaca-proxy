@@ -70,56 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-17T18:43:39.318Z",
+  "lastRun": "2026-12-17T18:54:11.360Z",
   "log": [
-    {
-      "time": "2026-12-03T19:31:21.203Z",
-      "type": "INFO",
-      "msg": "Top signal: NTSK (score 10)",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T19:31:21.203Z",
-      "type": "INFO",
-      "msg": "SKIP NTSK — already traded today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T19:31:21.203Z",
-      "type": "INFO",
-      "msg": "SKIP IONQ — already traded today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T19:31:21.203Z",
-      "type": "INFO",
-      "msg": "SKIP QNT — already traded today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T19:31:21.342Z",
-      "type": "INFO",
-      "msg": "Short screener — losers 50, kept 40",
-      "detail": "VSXY, MSTR, DXCM, HRL, BLSH, COIN, CRCL, MARA, CGON, DOO"
-    },
-    {
-      "time": "2026-12-03T19:31:21.782Z",
-      "type": "SIGNAL",
-      "msg": "VSXY — SHORT score 10 | gap -26.3% | relVol 4.5× | RSI 44",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-03T19:31:35.728Z",
-      "type": "INFO",
-      "msg": "Short rejections (38)",
-      "detail": "DXCM: above opening-range low (price $72.12 > ORL $71.13)  •  HRL: price $19.40 < $20 (short floor)  •  BLSH: price $17.60 < $20 (short floor)  •  COIN: relVol 2.0× < 2.5× (todayVol 18.4M)  •  CRCL: relVol 1.8× < 2.5× (todayVol 18.6M)  •  MARA: price $5.74 < $20 (short floor)  •  CGON: net up over ~5d ($84.71→$85.22) — no short into uptrend  •  DOO: avgVol 0.2M < 1M  •  DSGX: avgVol 0.4M < 1M  •  GLXY: price $11.53 < $20 (short floor)  •  TTAN: relVol 0.8× < 2.5× (todayVol 1.0M)  •  FIGR: relVol 0.8× < 2.5× (todayVol 3.6M)"
-    },
-    {
-      "time": "2026-12-03T19:31:35.728Z",
-      "type": "INFO",
-      "msg": "Top short: VSXY (score 10)",
-      "detail": ""
-    },
     {
       "time": "2026-12-03T19:31:35.728Z",
       "type": "INFO",
@@ -1268,6 +1220,54 @@
     },
     {
       "time": "2026-12-17T18:43:39.318Z",
+      "type": "INFO",
+      "msg": "No short signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-17T18:53:56.608Z",
+      "type": "INFO",
+      "msg": "Account: $99712.40 | 0 positions | 1 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-17T18:53:57.424Z",
+      "type": "INFO",
+      "msg": "Screener raw — gainers 50, actives 50, kept 40",
+      "detail": "MRNA, BMNR, CIFR, NVDA, NBIS, AMD, AGLT, MSTR, IREN, MRVL"
+    },
+    {
+      "time": "2026-12-17T18:53:57.424Z",
+      "type": "INFO",
+      "msg": "Scanning 40 candidates",
+      "detail": "40 screener + 0 watchlist"
+    },
+    {
+      "time": "2026-12-17T18:54:08.245Z",
+      "type": "INFO",
+      "msg": "Rejections (40)",
+      "detail": "MRNA: below VWAP (price $261.95 < VWAP $262.82)  •  BMNR: price $12.31 < $15  •  CIFR: price $7.39 < $15  •  NVDA: relVol 0.8× < 2× (todayVol 247.7M)  •  NBIS: relVol 0.7× < 2× (todayVol 19.7M)  •  AMD: relVol 0.5× < 2× (todayVol 17.6M)  •  AGLT: price $12.68 < $15  •  MSTR: relVol 0.6× < 2× (todayVol 22.9M)  •  IREN: price $13.47 < $15  •  MRVL: relVol 0.7× < 2× (todayVol 18.5M)  •  ALAB: relVol 0.6× < 2× (todayVol 2.9M)  •  SITM: relVol 0.6× < 2× (todayVol 1.2M)"
+    },
+    {
+      "time": "2026-12-17T18:54:08.245Z",
+      "type": "INFO",
+      "msg": "No signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-17T18:54:08.331Z",
+      "type": "INFO",
+      "msg": "Short screener — losers 34, kept 10",
+      "detail": "GRAL, WIX, FA, PPC, SPHR, JBS, SPOT, HTHT, HNI, ATAT"
+    },
+    {
+      "time": "2026-12-17T18:54:11.359Z",
+      "type": "INFO",
+      "msg": "Short rejections (10)",
+      "detail": "GRAL: avgVol 0.9M < 1M  •  WIX: avgVol 0.8M < 1M  •  FA: relVol 1.2× < 2.5× (todayVol 2.1M)  •  PPC: avgVol 0.9M < 1M  •  SPHR: avgVol 0.8M < 1M  •  JBS: price $13.05 < $20 (short floor)  •  SPOT: relVol 1.1× < 2.5× (todayVol 1.5M)  •  HTHT: relVol 0.6× < 2.5× (todayVol 1.2M)  •  HNI: avgVol 0.5M < 1M  •  ATAT: relVol 0.7× < 2.5× (todayVol 0.9M)"
+    },
+    {
+      "time": "2026-12-17T18:54:11.359Z",
       "type": "INFO",
       "msg": "No short signals meeting criteria",
       "detail": ""
