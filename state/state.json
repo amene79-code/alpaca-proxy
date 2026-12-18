@@ -83,56 +83,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-18T19:02:26.202Z",
+  "lastRun": "2026-12-18T19:13:09.641Z",
   "log": [
-    {
-      "time": "2026-12-15T10:40:58.358Z",
-      "type": "INFO",
-      "msg": "Account: $99732.82 | 0 positions | 0 trades today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-15T10:40:58.395Z",
-      "type": "INFO",
-      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-15T10:40:58.594Z",
-      "type": "INFO",
-      "msg": "Market closed or outside hours — no new entries",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-16T06:18:36.410Z",
-      "type": "INFO",
-      "msg": "New trading day — counter reset",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-16T06:18:36.653Z",
-      "type": "INFO",
-      "msg": "Account: $99732.82 | 0 positions | 0 trades today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-16T06:18:36.724Z",
-      "type": "INFO",
-      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-16T06:18:37.577Z",
-      "type": "INFO",
-      "msg": "Market closed or outside hours — no new entries",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-16T06:28:49.795Z",
-      "type": "INFO",
-      "msg": "Account: $99732.82 | 0 positions | 0 trades today",
-      "detail": ""
-    },
     {
       "time": "2026-12-16T06:28:49.805Z",
       "type": "INFO",
@@ -1281,6 +1233,54 @@
     },
     {
       "time": "2026-12-18T19:02:26.202Z",
+      "type": "INFO",
+      "msg": "No short signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-18T19:12:44.959Z",
+      "type": "INFO",
+      "msg": "Account: $99768.67 | 1 positions | 1 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-18T19:12:45.858Z",
+      "type": "INFO",
+      "msg": "Screener raw — gainers 50, actives 50, kept 40",
+      "detail": "RGTI, IONQ, QNT, IQMX, BB, LEGN, CCL, WULF, CRWV, ATEN"
+    },
+    {
+      "time": "2026-12-18T19:12:45.858Z",
+      "type": "INFO",
+      "msg": "Scanning 39 candidates",
+      "detail": "40 screener + 0 watchlist"
+    },
+    {
+      "time": "2026-12-18T19:12:59.852Z",
+      "type": "INFO",
+      "msg": "Rejections (39)",
+      "detail": "RGTI: price $12.81 < $15  •  IONQ: relVol 0.8× < 2× (todayVol 25.7M)  •  QNT: relVol 0.9× < 2× (todayVol 3.7M)  •  BB: price $12.62 < $15  •  LEGN: relVol 1.9× < 2× (todayVol 6.5M)  •  CCL: relVol 1.9× < 2× (todayVol 32.2M)  •  WULF: price $11.02 < $15  •  CRWV: relVol 0.7× < 2× (todayVol 38.4M)  •  ATEN: relVol 1.1× < 2× (todayVol 2.0M)  •  QBTS: price $10.15 < $15  •  NTSK: relVol 0.9× < 2× (todayVol 10.4M)  •  LIFE: relVol 1.1× < 2× (todayVol 2.1M)"
+    },
+    {
+      "time": "2026-12-18T19:12:59.852Z",
+      "type": "INFO",
+      "msg": "No signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-18T19:12:59.989Z",
+      "type": "INFO",
+      "msg": "Short screener — losers 50, kept 24",
+      "detail": "PRAX, BRVE, KOD, MAAS, SNDK, XENE, MU, LKNCY, AAOI, KEP"
+    },
+    {
+      "time": "2026-12-18T19:13:09.641Z",
+      "type": "INFO",
+      "msg": "Short rejections (24)",
+      "detail": "PRAX: avgVol 0.8M < 1M  •  BRVE: avgVol 0.7M < 1M  •  KOD: net up over ~5d ($118.65→$123.21) — no short into uptrend  •  MAAS: price $19.02 < $20 (short floor)  •  SNDK: net up over ~5d ($85.59→$89.57) — no short into uptrend  •  XENE: net up over ~5d ($41.32→$52.42) — no short into uptrend  •  MU: net up over ~5d ($756.75→$805.65) — no short into uptrend  •  LKNCY: gap -1.8% > -4% (not gapping down enough)  •  AAOI: net up over ~5d ($34.99→$35.08) — no short into uptrend  •  KEP: price $9.80 < $20 (short floor)  •  CELC: avgVol 0.9M < 1M  •  EQPT: price $17.22 < $20 (short floor)"
+    },
+    {
+      "time": "2026-12-18T19:13:09.641Z",
       "type": "INFO",
       "msg": "No short signals meeting criteria",
       "detail": ""
