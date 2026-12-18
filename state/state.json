@@ -3,7 +3,7 @@
     "IQMX": {
       "side": "long",
       "entry": 15.122099876403809,
-      "high": 15.24,
+      "high": 15.32,
       "low": 15.122099876403809,
       "initialSl": 14.84,
       "sl": 14.84,
@@ -83,56 +83,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-18T18:41:12.236Z",
+  "lastRun": "2026-12-18T18:51:44.278Z",
   "log": [
-    {
-      "time": "2026-12-11T06:21:52.673Z",
-      "type": "INFO",
-      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-11T06:21:52.976Z",
-      "type": "INFO",
-      "msg": "Market closed or outside hours — no new entries",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-11T06:32:14.596Z",
-      "type": "INFO",
-      "msg": "Account: $99732.82 | 0 positions | 0 trades today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-11T06:32:14.664Z",
-      "type": "INFO",
-      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-11T06:32:15.381Z",
-      "type": "INFO",
-      "msg": "Market closed or outside hours — no new entries",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-12T06:19:32.966Z",
-      "type": "INFO",
-      "msg": "New trading day — counter reset",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-12T06:19:33.198Z",
-      "type": "INFO",
-      "msg": "Account: $99732.82 | 0 positions | 0 trades today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-12T06:19:33.267Z",
-      "type": "INFO",
-      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
-      "detail": ""
-    },
     {
       "time": "2026-12-12T06:19:33.598Z",
       "type": "INFO",
@@ -1281,6 +1233,54 @@
     },
     {
       "time": "2026-12-18T18:41:12.236Z",
+      "type": "INFO",
+      "msg": "No short signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-18T18:51:27.288Z",
+      "type": "INFO",
+      "msg": "Account: $99776.09 | 1 positions | 1 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-18T18:51:28.122Z",
+      "type": "INFO",
+      "msg": "Screener raw — gainers 50, actives 50, kept 40",
+      "detail": "RGTI, IQMX, IONQ, QNT, LEGN, CCL, WULF, CRWV, BB, ATEN"
+    },
+    {
+      "time": "2026-12-18T18:51:28.122Z",
+      "type": "INFO",
+      "msg": "Scanning 39 candidates",
+      "detail": "40 screener + 0 watchlist"
+    },
+    {
+      "time": "2026-12-18T18:51:38.793Z",
+      "type": "INFO",
+      "msg": "Rejections (39)",
+      "detail": "RGTI: price $12.71 < $15  •  IONQ: relVol 0.8× < 2× (todayVol 24.9M)  •  QNT: relVol 0.9× < 2× (todayVol 3.5M)  •  LEGN: relVol 1.7× < 2× (todayVol 5.7M)  •  CCL: relVol 1.8× < 2× (todayVol 31.2M)  •  WULF: price $10.99 < $15  •  CRWV: relVol 0.6× < 2× (todayVol 36.9M)  •  BB: price $12.39 < $15  •  ATEN: relVol 1.0× < 2× (todayVol 1.9M)  •  QBTS: price $10.10 < $15  •  RDDT: relVol 1.1× < 2× (todayVol 4.4M)  •  NTSK: relVol 0.8× < 2× (todayVol 10.1M)"
+    },
+    {
+      "time": "2026-12-18T18:51:38.793Z",
+      "type": "INFO",
+      "msg": "No signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-18T18:51:38.889Z",
+      "type": "INFO",
+      "msg": "Short screener — losers 50, kept 19",
+      "detail": "PRAX, KOD, BRVE, MAAS, SNDK, XENE, MU, KEP, CELC, AAOI"
+    },
+    {
+      "time": "2026-12-18T18:51:44.278Z",
+      "type": "INFO",
+      "msg": "Short rejections (19)",
+      "detail": "PRAX: avgVol 0.8M < 1M  •  KOD: net up over ~5d ($118.65→$124.09) — no short into uptrend  •  BRVE: avgVol 0.7M < 1M  •  MAAS: price $19.22 < $20 (short floor)  •  SNDK: net up over ~5d ($85.59→$89.89) — no short into uptrend  •  XENE: net up over ~5d ($41.32→$52.66) — no short into uptrend  •  MU: net up over ~5d ($756.75→$809.11) — no short into uptrend  •  KEP: price $9.80 < $20 (short floor)  •  CELC: avgVol 0.9M < 1M  •  AAOI: net up over ~5d ($34.99→$35.24) — no short into uptrend  •  LKNCY: gap -1.2% > -4% (not gapping down enough)  •  RHP: avgVol 0.6M < 1M"
+    },
+    {
+      "time": "2026-12-18T18:51:44.278Z",
       "type": "INFO",
       "msg": "No short signals meeting criteria",
       "detail": ""
