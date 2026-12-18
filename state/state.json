@@ -3,7 +3,7 @@
     "IQMX": {
       "side": "long",
       "entry": 15.122099876403809,
-      "high": 15.122099876403809,
+      "high": 15.2,
       "low": 15.122099876403809,
       "initialSl": 14.84,
       "sl": 14.84,
@@ -83,56 +83,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-18T18:08:49.701Z",
+  "lastRun": "2026-12-18T18:19:32.792Z",
   "log": [
-    {
-      "time": "2026-12-04T21:30:35.729Z",
-      "type": "INFO",
-      "msg": "Market closed or outside hours — no new entries",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-08T02:45:13.941Z",
-      "type": "INFO",
-      "msg": "New trading day — counter reset",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-08T02:45:14.390Z",
-      "type": "INFO",
-      "msg": "Account: $99732.82 | 0 positions | 0 trades today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-08T02:45:14.400Z",
-      "type": "INFO",
-      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-08T02:45:14.514Z",
-      "type": "INFO",
-      "msg": "Market closed or outside hours — no new entries",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-08T02:55:24.413Z",
-      "type": "INFO",
-      "msg": "Account: $99732.82 | 0 positions | 0 trades today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-08T02:55:24.427Z",
-      "type": "INFO",
-      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-08T02:55:24.558Z",
-      "type": "INFO",
-      "msg": "Market closed or outside hours — no new entries",
-      "detail": ""
-    },
     {
       "time": "2026-12-08T23:53:15.098Z",
       "type": "INFO",
@@ -1281,6 +1233,54 @@
     },
     {
       "time": "2026-12-18T18:08:49.701Z",
+      "type": "INFO",
+      "msg": "No short signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-18T18:19:07.570Z",
+      "type": "INFO",
+      "msg": "Account: $99764.21 | 1 positions | 1 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-18T18:19:08.710Z",
+      "type": "INFO",
+      "msg": "Screener raw — gainers 50, actives 50, kept 40",
+      "detail": "RGTI, IONQ, QNT, IQMX, BB, CCL, WULF, CRWV, LEGN, RIVN"
+    },
+    {
+      "time": "2026-12-18T18:19:08.710Z",
+      "type": "INFO",
+      "msg": "Scanning 39 candidates",
+      "detail": "40 screener + 0 watchlist"
+    },
+    {
+      "time": "2026-12-18T18:19:23.398Z",
+      "type": "INFO",
+      "msg": "Rejections (39)",
+      "detail": "RGTI: price $12.65 < $15  •  IONQ: relVol 0.8× < 2× (todayVol 23.7M)  •  QNT: relVol 0.8× < 2× (todayVol 3.2M)  •  BB: price $12.60 < $15  •  CCL: relVol 1.8× < 2× (todayVol 29.8M)  •  WULF: price $11.03 < $15  •  CRWV: relVol 0.6× < 2× (todayVol 34.6M)  •  LEGN: relVol 1.6× < 2× (todayVol 5.4M)  •  RIVN: price $12.48 < $15  •  ATEN: relVol 1.0× < 2× (todayVol 1.8M)  •  NTSK: relVol 0.8× < 2× (todayVol 9.5M)  •  CORZ: price $11.99 < $15"
+    },
+    {
+      "time": "2026-12-18T18:19:23.398Z",
+      "type": "INFO",
+      "msg": "No signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-18T18:19:23.571Z",
+      "type": "INFO",
+      "msg": "Short screener — losers 50, kept 23",
+      "detail": "PRAX, BRVE, SNDK, KOD, MU, RHP, KEP, AAOI, XENE, TRAX"
+    },
+    {
+      "time": "2026-12-18T18:19:32.792Z",
+      "type": "INFO",
+      "msg": "Short rejections (23)",
+      "detail": "PRAX: avgVol 0.8M < 1M  •  BRVE: avgVol 0.7M < 1M  •  SNDK: net up over ~5d ($85.59→$89.00) — no short into uptrend  •  KOD: net up over ~5d ($118.65→$124.12) — no short into uptrend  •  MU: net up over ~5d ($756.75→$803.07) — no short into uptrend  •  RHP: avgVol 0.6M < 1M  •  KEP: price $9.76 < $20 (short floor)  •  AAOI: net up over ~5d ($34.99→$35.23) — no short into uptrend  •  XENE: net up over ~5d ($41.32→$53.22) — no short into uptrend  •  TRAX: avgVol 0.7M < 1M  •  WDC: net up over ~5d ($303.89→$361.08) — no short into uptrend  •  GDS: price $13.70 < $20 (short floor)"
+    },
+    {
+      "time": "2026-12-18T18:19:32.792Z",
       "type": "INFO",
       "msg": "No short signals meeting criteria",
       "detail": ""
