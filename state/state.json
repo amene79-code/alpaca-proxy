@@ -70,26 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-18T19:45:54.630Z",
+  "lastRun": "2026-12-18T21:42:42.659Z",
   "log": [
-    {
-      "time": "2026-12-17T18:22:22.064Z",
-      "type": "INFO",
-      "msg": "Short rejections (6)",
-      "detail": "GRAL: avgVol 0.8M < 1M  •  FA: price $19.99 < $20 (short floor)  •  PPC: avgVol 0.9M < 1M  •  WIX: avgVol 0.8M < 1M  •  JBS: price $13.01 < $20 (short floor)  •  SPOT: relVol 1.0× < 2.5× (todayVol 1.3M)"
-    },
-    {
-      "time": "2026-12-17T18:22:22.064Z",
-      "type": "INFO",
-      "msg": "No short signals meeting criteria",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-17T18:32:44.058Z",
-      "type": "INFO",
-      "msg": "Account: $99712.40 | 0 positions | 1 trades today",
-      "detail": ""
-    },
     {
       "time": "2026-12-17T18:32:44.648Z",
       "type": "INFO",
@@ -1270,6 +1252,24 @@
       "time": "2026-12-18T19:45:54.630Z",
       "type": "INFO",
       "msg": "No short signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-18T21:42:41.867Z",
+      "type": "INFO",
+      "msg": "Account: $99831.53 | 0 positions | 1 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-18T21:42:41.940Z",
+      "type": "INFO",
+      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-18T21:42:42.659Z",
+      "type": "INFO",
+      "msg": "Market closed or outside hours — no new entries",
       "detail": ""
     }
   ],
