@@ -1,7 +1,7 @@
 {
   "trailingStops": {},
-  "dailyTrades": 1,
-  "dailyDate": "2026-12-18",
+  "dailyTrades": 0,
+  "dailyDate": "2026-12-21",
   "openPositions": [
     "FIVE",
     "NVDA",
@@ -70,32 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-18T21:42:42.659Z",
+  "lastRun": "2026-12-21T21:25:16.601Z",
   "log": [
-    {
-      "time": "2026-12-17T18:32:44.648Z",
-      "type": "INFO",
-      "msg": "Screener raw — gainers 50, actives 50, kept 40",
-      "detail": "MRNA, BMNR, NVDA, CIFR, MSTR, AMD, AGLT, MRVL, IREN, KMX"
-    },
-    {
-      "time": "2026-12-17T18:32:44.648Z",
-      "type": "INFO",
-      "msg": "Scanning 40 candidates",
-      "detail": "40 screener + 0 watchlist"
-    },
-    {
-      "time": "2026-12-17T18:32:44.845Z",
-      "type": "SIGNAL",
-      "msg": "MRNA — score 8 | gap 20.4% | relVol 2.7× | RSI 41",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-17T18:32:57.701Z",
-      "type": "INFO",
-      "msg": "Rejections (39)",
-      "detail": "BMNR: price $12.32 < $15  •  NVDA: relVol 0.7× < 2× (todayVol 235.0M)  •  CIFR: price $7.36 < $15  •  MSTR: relVol 0.6× < 2× (todayVol 22.1M)  •  AMD: relVol 0.5× < 2× (todayVol 16.8M)  •  AGLT: price $12.65 < $15  •  MRVL: relVol 0.6× < 2× (todayVol 17.9M)  •  IREN: price $13.48 < $15  •  KMX: relVol 1.6× < 2× (todayVol 3.9M)  •  ALAB: relVol 0.5× < 2× (todayVol 2.7M)  •  NBIS: relVol 0.7× < 2× (todayVol 18.3M)  •  SITM: relVol 0.6× < 2× (todayVol 1.1M)"
-    },
     {
       "time": "2026-12-17T18:32:57.701Z",
       "type": "INFO",
@@ -1271,11 +1247,33 @@
       "type": "INFO",
       "msg": "Market closed or outside hours — no new entries",
       "detail": ""
+    },
+    {
+      "time": "2026-12-21T21:25:16.364Z",
+      "type": "INFO",
+      "msg": "New trading day — counter reset",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-21T21:25:16.469Z",
+      "type": "INFO",
+      "msg": "Account: $99831.45 | 0 positions | 0 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-21T21:25:16.479Z",
+      "type": "INFO",
+      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-21T21:25:16.601Z",
+      "type": "INFO",
+      "msg": "Market closed or outside hours — no new entries",
+      "detail": ""
     }
   ],
-  "tradedToday": [
-    "IQMX"
-  ],
+  "tradedToday": [],
   "shortDailyTrades": 0,
   "shortTradedToday": []
 }
