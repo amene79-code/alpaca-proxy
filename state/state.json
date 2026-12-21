@@ -70,26 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-21T21:25:16.601Z",
+  "lastRun": "2026-12-21T21:35:32.619Z",
   "log": [
-    {
-      "time": "2026-12-17T18:32:57.701Z",
-      "type": "INFO",
-      "msg": "Top signal: MRNA (score 8)",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-17T18:32:57.701Z",
-      "type": "INFO",
-      "msg": "SKIP MRNA — already traded today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-17T18:32:57.807Z",
-      "type": "INFO",
-      "msg": "Short screener — losers 23, kept 7",
-      "detail": "GRAL, FA, PPC, WIX, JBS, SPHR, SPOT"
-    },
     {
       "time": "2026-12-17T18:33:00.178Z",
       "type": "INFO",
@@ -1268,6 +1250,24 @@
     },
     {
       "time": "2026-12-21T21:25:16.601Z",
+      "type": "INFO",
+      "msg": "Market closed or outside hours — no new entries",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-21T21:35:32.446Z",
+      "type": "INFO",
+      "msg": "Account: $99831.45 | 0 positions | 0 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-21T21:35:32.471Z",
+      "type": "INFO",
+      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-21T21:35:32.619Z",
       "type": "INFO",
       "msg": "Market closed or outside hours — no new entries",
       "detail": ""
