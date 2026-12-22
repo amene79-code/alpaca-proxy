@@ -70,26 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-22T20:30:46.322Z",
+  "lastRun": "2026-12-22T23:58:19.373Z",
   "log": [
-    {
-      "time": "2026-12-17T19:36:28.838Z",
-      "type": "INFO",
-      "msg": "Short rejections (10)",
-      "detail": "GRAL: avgVol 0.9M < 1M  •  PPC: avgVol 0.9M < 1M  •  JBS: price $12.97 < $20 (short floor)  •  FA: relVol 1.3× < 2.5× (todayVol 2.4M)  •  ORKA: net up over ~5d ($94.72→$115.70) — no short into uptrend  •  LEN: relVol 2.4× < 2.5× (todayVol 11.5M)  •  WIX: avgVol 0.8M < 1M  •  HTHT: relVol 0.6× < 2.5× (todayVol 1.3M)  •  SPOT: relVol 1.2× < 2.5× (todayVol 1.6M)  •  HNI: avgVol 0.5M < 1M"
-    },
-    {
-      "time": "2026-12-17T19:36:28.838Z",
-      "type": "INFO",
-      "msg": "No short signals meeting criteria",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-17T19:46:42.338Z",
-      "type": "INFO",
-      "msg": "Account: $99712.40 | 0 positions | 1 trades today",
-      "detail": ""
-    },
     {
       "time": "2026-12-17T19:46:43.058Z",
       "type": "INFO",
@@ -1270,6 +1252,24 @@
       "time": "2026-12-22T20:30:46.322Z",
       "type": "INFO",
       "msg": "No short signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-22T23:58:18.930Z",
+      "type": "INFO",
+      "msg": "Account: $99818.15 | 0 positions | 1 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-22T23:58:18.992Z",
+      "type": "INFO",
+      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-22T23:58:19.373Z",
+      "type": "INFO",
+      "msg": "Market closed or outside hours — no new entries",
       "detail": ""
     }
   ],
