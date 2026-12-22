@@ -1,18 +1,5 @@
 {
-  "trailingStops": {
-    "MP": {
-      "side": "long",
-      "entry": 41.7599983215332,
-      "high": 41.7599983215332,
-      "low": 41.7599983215332,
-      "initialSl": 41.38,
-      "sl": 41.38,
-      "tp": 42.76,
-      "slOrderId": null,
-      "tpOrderId": null,
-      "movedToBreakeven": false
-    }
-  },
+  "trailingStops": {},
   "dailyTrades": 1,
   "dailyDate": "2026-12-22",
   "openPositions": [
@@ -83,56 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-22T19:58:36.743Z",
+  "lastRun": "2026-12-22T20:09:13.623Z",
   "log": [
-    {
-      "time": "2026-12-17T19:04:24.024Z",
-      "type": "INFO",
-      "msg": "Scanning 40 candidates",
-      "detail": "40 screener + 0 watchlist"
-    },
-    {
-      "time": "2026-12-17T19:04:37.194Z",
-      "type": "INFO",
-      "msg": "Rejections (40)",
-      "detail": "MRNA: below VWAP (price $260.73 < VWAP $262.82)  •  BMNR: price $12.31 < $15  •  CIFR: price $7.39 < $15  •  NVDA: relVol 0.8× < 2× (todayVol 252.2M)  •  NBIS: relVol 0.7× < 2× (todayVol 20.0M)  •  AMD: relVol 0.5× < 2× (todayVol 18.0M)  •  AGLT: price $12.60 < $15  •  SITM: relVol 0.7× < 2× (todayVol 1.2M)  •  MSTR: relVol 0.7× < 2× (todayVol 23.5M)  •  MRVL: relVol 0.7× < 2× (todayVol 18.9M)  •  IREN: price $13.44 < $15  •  ALAB: relVol 0.6× < 2× (todayVol 3.0M)"
-    },
-    {
-      "time": "2026-12-17T19:04:37.194Z",
-      "type": "INFO",
-      "msg": "No signals meeting criteria",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-17T19:04:37.342Z",
-      "type": "INFO",
-      "msg": "Short screener — losers 35, kept 10",
-      "detail": "GRAL, WIX, PPC, FA, JBS, SPOT, SPHR, HTHT, HNI, ATAT"
-    },
-    {
-      "time": "2026-12-17T19:04:40.991Z",
-      "type": "INFO",
-      "msg": "Short rejections (10)",
-      "detail": "GRAL: avgVol 0.9M < 1M  •  WIX: avgVol 0.8M < 1M  •  PPC: avgVol 0.9M < 1M  •  FA: relVol 1.2× < 2.5× (todayVol 2.2M)  •  JBS: price $13.01 < $20 (short floor)  •  SPOT: relVol 1.1× < 2.5× (todayVol 1.5M)  •  SPHR: avgVol 0.8M < 1M  •  HTHT: relVol 0.6× < 2.5× (todayVol 1.2M)  •  HNI: avgVol 0.5M < 1M  •  ATAT: relVol 0.7× < 2.5× (todayVol 0.9M)"
-    },
-    {
-      "time": "2026-12-17T19:04:40.992Z",
-      "type": "INFO",
-      "msg": "No short signals meeting criteria",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-17T19:15:04.736Z",
-      "type": "INFO",
-      "msg": "Account: $99712.40 | 0 positions | 1 trades today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-17T19:15:06.809Z",
-      "type": "INFO",
-      "msg": "Screener raw — gainers 50, actives 50, kept 40",
-      "detail": "MRNA, BMNR, CIFR, NVDA, NBIS, AMD, AGLT, MSTR, IREN, GLXY"
-    },
     {
       "time": "2026-12-17T19:15:06.809Z",
       "type": "INFO",
@@ -1281,6 +1220,54 @@
     },
     {
       "time": "2026-12-22T19:58:36.743Z",
+      "type": "INFO",
+      "msg": "No short signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-22T20:08:54.196Z",
+      "type": "INFO",
+      "msg": "Account: $99818.15 | 0 positions | 1 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-22T20:08:54.857Z",
+      "type": "INFO",
+      "msg": "Screener raw — gainers 37, actives 50, kept 25",
+      "detail": "MP, USAR, DAO, IQMX, KBR, BEKE, TREX, GRAB, NU, T"
+    },
+    {
+      "time": "2026-12-22T20:08:54.857Z",
+      "type": "INFO",
+      "msg": "Scanning 25 candidates",
+      "detail": "25 screener + 0 watchlist"
+    },
+    {
+      "time": "2026-12-22T20:09:01.936Z",
+      "type": "INFO",
+      "msg": "Rejections (25)",
+      "detail": "MP: below VWAP (price $40.87 < VWAP $40.98)  •  USAR: price $5.58 < $15  •  DAO: avgVol 0.1M < 1M  •  IQMX: price $14.34 < $15  •  KBR: relVol 0.8× < 2× (todayVol 2.1M)  •  BEKE: relVol 0.8× < 2× (todayVol 3.4M)  •  TREX: relVol 0.8× < 2× (todayVol 1.3M)  •  GRAB: price $2.73 < $15  •  NU: price $13.06 < $15  •  T: gap 1.1% < 4% (price $23.83 vs priorClose $23.57)  •  NFLX: gap 0.3% < 4% (price $63.29 vs priorClose $63.07)  •  MSTR: gap 0.6% < 4% (price $58.34 vs priorClose $57.98)"
+    },
+    {
+      "time": "2026-12-22T20:09:01.936Z",
+      "type": "INFO",
+      "msg": "No signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-22T20:09:02.017Z",
+      "type": "INFO",
+      "msg": "Short screener — losers 50, kept 40",
+      "detail": "AXTI, LEGN, COHR, CDNS, SNPS, CAMT, CBRS, IREN, IONQ, QBTS"
+    },
+    {
+      "time": "2026-12-22T20:09:13.623Z",
+      "type": "INFO",
+      "msg": "Short rejections (40)",
+      "detail": "AXTI: net up over ~5d ($31.68→$34.64) — no short into uptrend  •  LEGN: price $16.76 < $20 (short floor)  •  COHR: relVol 1.3× < 2.5× (todayVol 9.7M)  •  CDNS: relVol 0.9× < 2.5× (todayVol 2.3M)  •  SNPS: relVol 0.9× < 2.5× (todayVol 1.9M)  •  CAMT: avgVol 0.6M < 1M  •  CBRS: net up over ~5d ($108.97→$127.78) — no short into uptrend  •  IREN: price $12.22 < $20 (short floor)  •  IONQ: net up over ~5d ($29.76→$32.80) — no short into uptrend  •  QBTS: price $9.51 < $20 (short floor)  •  RGTI: price $11.59 < $20 (short floor)  •  INFQ: price $9.48 < $20 (short floor)"
+    },
+    {
+      "time": "2026-12-22T20:09:13.623Z",
       "type": "INFO",
       "msg": "No short signals meeting criteria",
       "detail": ""
