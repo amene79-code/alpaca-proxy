@@ -70,56 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-23T19:58:36.453Z",
+  "lastRun": "2026-12-23T20:09:10.915Z",
   "log": [
-    {
-      "time": "2026-12-17T20:29:14.645Z",
-      "type": "INFO",
-      "msg": "No signals meeting criteria",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-17T20:29:14.747Z",
-      "type": "INFO",
-      "msg": "Short screener — losers 36, kept 10",
-      "detail": "GRAL, FA, JBS, CAR, PPC, SPOT, TGLS, LEN, SPHR, HTHT"
-    },
-    {
-      "time": "2026-12-17T20:29:18.212Z",
-      "type": "INFO",
-      "msg": "Short rejections (10)",
-      "detail": "GRAL: avgVol 0.9M < 1M  •  FA: relVol 1.5× < 2.5× (todayVol 2.7M)  •  JBS: price $13.02 < $20 (short floor)  •  CAR: avgVol 0.4M < 1M  •  PPC: avgVol 1.0M < 1M  •  SPOT: relVol 1.4× < 2.5× (todayVol 1.8M)  •  TGLS: avgVol 0.9M < 1M  •  LEN: above opening-range low (price $66.73 > ORL $64.21)  •  SPHR: avgVol 0.8M < 1M  •  HTHT: relVol 0.7× < 2.5× (todayVol 1.4M)"
-    },
-    {
-      "time": "2026-12-17T20:29:18.212Z",
-      "type": "INFO",
-      "msg": "No short signals meeting criteria",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-17T22:12:16.657Z",
-      "type": "INFO",
-      "msg": "Account: $99709.02 | 1 positions | 2 trades today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-17T22:12:16.667Z",
-      "type": "INFO",
-      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-17T22:12:17.438Z",
-      "type": "INFO",
-      "msg": "Market closed or outside hours — no new entries",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-18T17:57:50.489Z",
-      "type": "INFO",
-      "msg": "New trading day — counter reset",
-      "detail": ""
-    },
     {
       "time": "2026-12-18T17:57:50.572Z",
       "type": "INFO",
@@ -1268,6 +1220,54 @@
     },
     {
       "time": "2026-12-23T19:58:36.453Z",
+      "type": "INFO",
+      "msg": "No short signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-23T20:08:52.501Z",
+      "type": "INFO",
+      "msg": "Account: $99805.57 | 0 positions | 1 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-23T20:08:53.035Z",
+      "type": "INFO",
+      "msg": "Screener raw — gainers 50, actives 50, kept 40",
+      "detail": "USAR, ALM, ANT, MP, SA, CRWV, APLD, SMCI, ABVX, ERAS"
+    },
+    {
+      "time": "2026-12-23T20:08:53.035Z",
+      "type": "INFO",
+      "msg": "Scanning 40 candidates",
+      "detail": "40 screener + 0 watchlist"
+    },
+    {
+      "time": "2026-12-23T20:09:05.486Z",
+      "type": "INFO",
+      "msg": "Rejections (40)",
+      "detail": "USAR: price $6.76 < $15  •  ALM: price $9.45 < $15  •  ANT: gap 2.5% < 4% (price $152.16 vs priorClose $148.50)  •  MP: ATR 0.46% < 0.5%  •  SA: avgVol 0.8M < 1M  •  CRWV: gap 2.0% < 4% (price $55.93 vs priorClose $54.86)  •  APLD: price $11.34 < $15  •  SMCI: gap 2.4% < 4% (price $27.09 vs priorClose $26.45)  •  ABVX: relVol 0.7× < 2× (todayVol 1.0M)  •  ERAS: gap 2.5% < 4% (price $19.43 vs priorClose $18.95)  •  WING: avgVol 0.9M < 1M  •  FRVO: gap -0.7% < 4% (price $17.69 vs priorClose $17.81)"
+    },
+    {
+      "time": "2026-12-23T20:09:05.487Z",
+      "type": "INFO",
+      "msg": "No signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-23T20:09:05.598Z",
+      "type": "INFO",
+      "msg": "Short screener — losers 40, kept 16",
+      "detail": "AGLT, BRVE, RGTI, YOU, WIX, DXC, KBR, IONQ, LYCA, ASTS"
+    },
+    {
+      "time": "2026-12-23T20:09:10.914Z",
+      "type": "INFO",
+      "msg": "Short rejections (16)",
+      "detail": "AGLT: price $14.78 < $20 (short floor)  •  BRVE: avgVol 0.7M < 1M  •  RGTI: price $10.71 < $20 (short floor)  •  YOU: relVol 0.6× < 2.5× (todayVol 1.1M)  •  WIX: avgVol 0.7M < 1M  •  DXC: price $14.10 < $20 (short floor)  •  KBR: gap 0.4% > -4% (not gapping down enough)  •  IONQ: net up over ~5d ($29.76→$31.03) — no short into uptrend  •  LYCA: avgVol 0.7M < 1M  •  ASTS: net up over ~5d ($22.98→$28.65) — no short into uptrend  •  IQMX: price $13.67 < $20 (short floor)  •  CDNA: net up over ~5d ($81.70→$82.22) — no short into uptrend"
+    },
+    {
+      "time": "2026-12-23T20:09:10.914Z",
       "type": "INFO",
       "msg": "No short signals meeting criteria",
       "detail": ""
