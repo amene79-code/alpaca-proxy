@@ -70,56 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-23T20:19:53.948Z",
+  "lastRun": "2026-12-23T20:30:38.072Z",
   "log": [
-    {
-      "time": "2026-12-18T17:58:04.864Z",
-      "type": "INFO",
-      "msg": "Short screener — losers 50, kept 23",
-      "detail": "BRVE, PRAX, SNDK, KOD, MU, RHP, KEP, WDC, AAOI, BEAM"
-    },
-    {
-      "time": "2026-12-18T17:58:12.731Z",
-      "type": "INFO",
-      "msg": "Short rejections (23)",
-      "detail": "BRVE: avgVol 0.7M < 1M  •  PRAX: avgVol 0.8M < 1M  •  SNDK: net up over ~5d ($85.59→$88.38) — no short into uptrend  •  KOD: net up over ~5d ($118.65→$123.27) — no short into uptrend  •  MU: net up over ~5d ($756.75→$791.94) — no short into uptrend  •  RHP: avgVol 0.6M < 1M  •  KEP: price $9.74 < $20 (short floor)  •  WDC: net up over ~5d ($303.89→$359.31) — no short into uptrend  •  AAOI: net up over ~5d ($34.99→$35.25) — no short into uptrend  •  BEAM: relVol 0.4× < 2.5× (todayVol 0.7M)  •  GDS: price $13.66 < $20 (short floor)  •  TRAX: avgVol 0.7M < 1M"
-    },
-    {
-      "time": "2026-12-18T17:58:12.731Z",
-      "type": "INFO",
-      "msg": "No short signals meeting criteria",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-18T18:08:28.528Z",
-      "type": "INFO",
-      "msg": "Account: $99756.29 | 1 positions | 1 trades today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-18T18:08:29.207Z",
-      "type": "INFO",
-      "msg": "Screener raw — gainers 50, actives 50, kept 40",
-      "detail": "RGTI, IONQ, QNT, BB, IQMX, WULF, LEGN, CCL, CRWV, RIVN"
-    },
-    {
-      "time": "2026-12-18T18:08:29.207Z",
-      "type": "INFO",
-      "msg": "Scanning 39 candidates",
-      "detail": "40 screener + 0 watchlist"
-    },
-    {
-      "time": "2026-12-18T18:08:41.999Z",
-      "type": "INFO",
-      "msg": "Rejections (39)",
-      "detail": "RGTI: price $12.61 < $15  •  IONQ: relVol 0.7× < 2× (todayVol 23.1M)  •  QNT: relVol 0.8× < 2× (todayVol 3.1M)  •  BB: price $12.61 < $15  •  WULF: price $11.07 < $15  •  LEGN: relVol 1.6× < 2× (todayVol 5.3M)  •  CCL: relVol 1.7× < 2× (todayVol 29.3M)  •  CRWV: relVol 0.6× < 2× (todayVol 34.1M)  •  RIVN: price $12.50 < $15  •  CORZ: price $11.99 < $15  •  QBTS: price $10.11 < $15  •  LIFE: relVol 0.9× < 2× (todayVol 1.8M)"
-    },
-    {
-      "time": "2026-12-18T18:08:41.999Z",
-      "type": "INFO",
-      "msg": "No signals meeting criteria",
-      "detail": ""
-    },
     {
       "time": "2026-12-18T18:08:42.122Z",
       "type": "INFO",
@@ -1268,6 +1220,54 @@
     },
     {
       "time": "2026-12-23T20:19:53.948Z",
+      "type": "INFO",
+      "msg": "No short signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-23T20:30:20.798Z",
+      "type": "INFO",
+      "msg": "Account: $99805.57 | 0 positions | 1 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-23T20:30:22.405Z",
+      "type": "INFO",
+      "msg": "Screener raw — gainers 50, actives 50, kept 40",
+      "detail": "USAR, ALM, ANT, SA, MP, APLD, CRWV, SMCI, ABVX, ERAS"
+    },
+    {
+      "time": "2026-12-23T20:30:22.405Z",
+      "type": "INFO",
+      "msg": "Scanning 40 candidates",
+      "detail": "40 screener + 0 watchlist"
+    },
+    {
+      "time": "2026-12-23T20:30:33.100Z",
+      "type": "INFO",
+      "msg": "Rejections (40)",
+      "detail": "USAR: price $6.66 < $15  •  ALM: price $9.48 < $15  •  ANT: gap 3.0% < 4% (price $152.88 vs priorClose $148.50)  •  SA: avgVol 0.8M < 1M  •  MP: ATR 0.47% < 0.5%  •  APLD: price $11.33 < $15  •  CRWV: gap 0.8% < 4% (price $55.28 vs priorClose $54.86)  •  SMCI: gap 3.0% < 4% (price $27.24 vs priorClose $26.45)  •  ABVX: relVol 0.8× < 2× (todayVol 1.1M)  •  ERAS: gap 3.4% < 4% (price $19.59 vs priorClose $18.95)  •  WING: avgVol 0.9M < 1M  •  FRVO: gap -0.0% < 4% (price $17.81 vs priorClose $17.81)"
+    },
+    {
+      "time": "2026-12-23T20:30:33.100Z",
+      "type": "INFO",
+      "msg": "No signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-23T20:30:33.210Z",
+      "type": "INFO",
+      "msg": "Short screener — losers 39, kept 16",
+      "detail": "AGLT, BRVE, YOU, WIX, RGTI, LYCA, DXC, KBR, IONQ, RHI"
+    },
+    {
+      "time": "2026-12-23T20:30:38.072Z",
+      "type": "INFO",
+      "msg": "Short rejections (16)",
+      "detail": "AGLT: price $14.63 < $20 (short floor)  •  BRVE: avgVol 0.7M < 1M  •  YOU: relVol 0.6× < 2.5× (todayVol 1.2M)  •  WIX: avgVol 0.8M < 1M  •  RGTI: price $10.72 < $20 (short floor)  •  LYCA: avgVol 0.7M < 1M  •  DXC: price $14.09 < $20 (short floor)  •  KBR: gap 0.4% > -4% (not gapping down enough)  •  IONQ: net up over ~5d ($29.76→$31.14) — no short into uptrend  •  RHI: relVol 0.4× < 2.5× (todayVol 0.8M)  •  CDNA: net up over ~5d ($81.70→$82.18) — no short into uptrend  •  ASTS: net up over ~5d ($22.98→$28.72) — no short into uptrend"
+    },
+    {
+      "time": "2026-12-23T20:30:38.072Z",
       "type": "INFO",
       "msg": "No short signals meeting criteria",
       "detail": ""
