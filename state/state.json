@@ -1,18 +1,5 @@
 {
-  "trailingStops": {
-    "MP": {
-      "side": "long",
-      "entry": 45.18470001220703,
-      "high": 45.27,
-      "low": 45.18470001220703,
-      "initialSl": 44.84,
-      "sl": 44.84,
-      "tp": 46.09,
-      "slOrderId": null,
-      "tpOrderId": null,
-      "movedToBreakeven": false
-    }
-  },
+  "trailingStops": {},
   "dailyTrades": 1,
   "dailyDate": "2026-12-23",
   "openPositions": [
@@ -83,68 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-23T19:48:01.905Z",
+  "lastRun": "2026-12-23T19:58:36.453Z",
   "log": [
-    {
-      "time": "2026-12-17T20:18:16.220Z",
-      "type": "INFO",
-      "msg": "Scanning 39 candidates",
-      "detail": "40 screener + 0 watchlist"
-    },
-    {
-      "time": "2026-12-17T20:18:27.323Z",
-      "type": "INFO",
-      "msg": "Rejections (39)",
-      "detail": "BMNR: price $12.41 < $15  •  MRNA: below VWAP (price $251.73 < VWAP $261.71)  •  NVDA: relVol 0.9× < 2× (todayVol 289.2M)  •  CIFR: price $7.36 < $15  •  AMD: relVol 0.6× < 2× (todayVol 20.8M)  •  MRVL: relVol 0.7× < 2× (todayVol 21.4M)  •  NBIS: relVol 0.8× < 2× (todayVol 21.7M)  •  IONQ: relVol 0.6× < 2× (todayVol 19.6M)  •  AGLT: price $12.43 < $15  •  CRDO: relVol 0.9× < 2× (todayVol 8.1M)  •  GLXY: price $10.39 < $15  •  SITM: relVol 0.8× < 2× (todayVol 1.5M)"
-    },
-    {
-      "time": "2026-12-17T20:18:27.323Z",
-      "type": "INFO",
-      "msg": "No signals meeting criteria",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-17T20:18:27.414Z",
-      "type": "INFO",
-      "msg": "Short screener — losers 40, kept 10",
-      "detail": "GRAL, FA, PPC, JBS, CAR, SPOT, LEN, TGLS, SPHR, HTHT"
-    },
-    {
-      "time": "2026-12-17T20:18:30.564Z",
-      "type": "INFO",
-      "msg": "Short rejections (10)",
-      "detail": "GRAL: avgVol 0.9M < 1M  •  FA: relVol 1.4× < 2.5× (todayVol 2.6M)  •  PPC: avgVol 1.0M < 1M  •  JBS: price $12.98 < $20 (short floor)  •  CAR: avgVol 0.4M < 1M  •  SPOT: relVol 1.4× < 2.5× (todayVol 1.8M)  •  LEN: above opening-range low (price $66.81 > ORL $64.21)  •  TGLS: avgVol 0.9M < 1M  •  SPHR: avgVol 0.8M < 1M  •  HTHT: relVol 0.7× < 2.5× (todayVol 1.4M)"
-    },
-    {
-      "time": "2026-12-17T20:18:30.564Z",
-      "type": "INFO",
-      "msg": "No short signals meeting criteria",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-17T20:29:00.164Z",
-      "type": "INFO",
-      "msg": "Account: $99719.16 | 1 positions | 2 trades today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-17T20:29:02.125Z",
-      "type": "INFO",
-      "msg": "Screener raw — gainers 50, actives 50, kept 40",
-      "detail": "BMNR, NVDA, CIFR, MRNA, IONQ, AMD, NBIS, MRVL, AGLT, CRDO"
-    },
-    {
-      "time": "2026-12-17T20:29:02.125Z",
-      "type": "INFO",
-      "msg": "Scanning 39 candidates",
-      "detail": "40 screener + 0 watchlist"
-    },
-    {
-      "time": "2026-12-17T20:29:14.645Z",
-      "type": "INFO",
-      "msg": "Rejections (39)",
-      "detail": "BMNR: price $12.48 < $15  •  NVDA: relVol 0.9× < 2× (todayVol 293.9M)  •  CIFR: price $7.39 < $15  •  MRNA: below VWAP (price $247.00 < VWAP $261.48)  •  IONQ: relVol 0.7× < 2× (todayVol 20.6M)  •  AMD: relVol 0.6× < 2× (todayVol 21.3M)  •  NBIS: relVol 0.8× < 2× (todayVol 22.0M)  •  MRVL: relVol 0.8× < 2× (todayVol 22.0M)  •  AGLT: price $12.57 < $15  •  CRDO: relVol 0.9× < 2× (todayVol 8.4M)  •  GLXY: price $10.44 < $15  •  SKYD: price $8.40 < $15"
-    },
     {
       "time": "2026-12-17T20:29:14.645Z",
       "type": "INFO",
@@ -1281,6 +1208,66 @@
     },
     {
       "time": "2026-12-23T19:48:01.905Z",
+      "type": "INFO",
+      "msg": "No short signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-23T19:58:17.020Z",
+      "type": "INFO",
+      "msg": "Account: $99805.57 | 0 positions | 1 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-23T19:58:17.676Z",
+      "type": "INFO",
+      "msg": "Screener raw — gainers 50, actives 50, kept 40",
+      "detail": "USAR, ALM, ANT, MP, SA, CRWV, APLD, ABVX, SMCI, ERAS"
+    },
+    {
+      "time": "2026-12-23T19:58:17.676Z",
+      "type": "INFO",
+      "msg": "Scanning 40 candidates",
+      "detail": "40 screener + 0 watchlist"
+    },
+    {
+      "time": "2026-12-23T19:58:18.795Z",
+      "type": "SIGNAL",
+      "msg": "MP — score 9 | gap 24.8% | relVol 4.0× | RSI 60",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-23T19:58:31.008Z",
+      "type": "INFO",
+      "msg": "Rejections (39)",
+      "detail": "USAR: price $6.75 < $15  •  ALM: price $9.46 < $15  •  ANT: gap 2.8% < 4% (price $152.67 vs priorClose $148.50)  •  SA: avgVol 0.8M < 1M  •  CRWV: gap 1.6% < 4% (price $55.76 vs priorClose $54.86)  •  APLD: price $11.34 < $15  •  ABVX: relVol 0.7× < 2× (todayVol 0.9M)  •  SMCI: gap 2.8% < 4% (price $27.18 vs priorClose $26.45)  •  ERAS: gap 2.3% < 4% (price $19.38 vs priorClose $18.95)  •  FRVO: gap -0.5% < 4% (price $17.72 vs priorClose $17.81)  •  WING: avgVol 0.9M < 1M  •  VERA: gap 1.1% < 4% (price $29.93 vs priorClose $29.59)"
+    },
+    {
+      "time": "2026-12-23T19:58:31.008Z",
+      "type": "INFO",
+      "msg": "Top signal: MP (score 9)",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-23T19:58:31.008Z",
+      "type": "INFO",
+      "msg": "SKIP MP — already traded today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-23T19:58:31.172Z",
+      "type": "INFO",
+      "msg": "Short screener — losers 37, kept 15",
+      "detail": "BRVE, AGLT, RGTI, YOU, IONQ, LYCA, DXC, WIX, KBR, IQMX"
+    },
+    {
+      "time": "2026-12-23T19:58:36.453Z",
+      "type": "INFO",
+      "msg": "Short rejections (15)",
+      "detail": "BRVE: avgVol 0.7M < 1M  •  AGLT: price $14.75 < $20 (short floor)  •  RGTI: price $10.70 < $20 (short floor)  •  YOU: relVol 0.6× < 2.5× (todayVol 1.0M)  •  IONQ: net up over ~5d ($29.76→$30.93) — no short into uptrend  •  LYCA: avgVol 0.7M < 1M  •  DXC: price $14.11 < $20 (short floor)  •  WIX: avgVol 0.7M < 1M  •  KBR: gap 0.4% > -4% (not gapping down enough)  •  IQMX: price $13.65 < $20 (short floor)  •  CDNA: net up over ~5d ($81.70→$82.28) — no short into uptrend  •  ASTS: net up over ~5d ($22.98→$28.80) — no short into uptrend"
+    },
+    {
+      "time": "2026-12-23T19:58:36.453Z",
       "type": "INFO",
       "msg": "No short signals meeting criteria",
       "detail": ""
