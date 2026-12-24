@@ -70,26 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-24T20:13:39.609Z",
+  "lastRun": "2026-12-24T20:23:55.225Z",
   "log": [
-    {
-      "time": "2026-12-18T18:41:04.703Z",
-      "type": "INFO",
-      "msg": "Rejections (39)",
-      "detail": "RGTI: price $12.76 < $15  •  IONQ: relVol 0.8× < 2× (todayVol 24.5M)  •  QNT: relVol 0.9× < 2× (todayVol 3.5M)  •  LEGN: relVol 1.7× < 2× (todayVol 5.6M)  •  CCL: relVol 1.8× < 2× (todayVol 30.8M)  •  MGRT: avgVol 0.0M < 1M  •  CRWV: relVol 0.6× < 2× (todayVol 36.2M)  •  WULF: price $10.98 < $15  •  ANT: relVol 0.5× < 2× (todayVol 93.4M)  •  NTSK: relVol 0.8× < 2× (todayVol 9.8M)  •  ATEN: relVol 1.0× < 2× (todayVol 1.9M)  •  QBTS: price $10.14 < $15"
-    },
-    {
-      "time": "2026-12-18T18:41:04.703Z",
-      "type": "INFO",
-      "msg": "No signals meeting criteria",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-18T18:41:04.797Z",
-      "type": "INFO",
-      "msg": "Short screener — losers 50, kept 22",
-      "detail": "PRAX, KOD, SNDK, MAAS, BRVE, RHP, KEP, MU, XENE, AAOI"
-    },
     {
       "time": "2026-12-18T18:41:12.236Z",
       "type": "INFO",
@@ -1268,6 +1250,24 @@
     },
     {
       "time": "2026-12-24T20:13:39.608Z",
+      "type": "INFO",
+      "msg": "Market closed or outside hours — no new entries",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-24T20:23:55.046Z",
+      "type": "INFO",
+      "msg": "Account: $99805.52 | 0 positions | 0 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-24T20:23:55.054Z",
+      "type": "INFO",
+      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-24T20:23:55.225Z",
       "type": "INFO",
       "msg": "Market closed or outside hours — no new entries",
       "detail": ""
