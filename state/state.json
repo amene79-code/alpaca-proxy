@@ -1,7 +1,7 @@
 {
   "trailingStops": {},
-  "dailyTrades": 1,
-  "dailyDate": "2026-12-23",
+  "dailyTrades": 0,
+  "dailyDate": "2026-12-24",
   "openPositions": [
     "FIVE",
     "NVDA",
@@ -70,32 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-23T23:48:05.025Z",
+  "lastRun": "2026-12-24T19:21:33.587Z",
   "log": [
-    {
-      "time": "2026-12-18T18:19:07.570Z",
-      "type": "INFO",
-      "msg": "Account: $99764.21 | 1 positions | 1 trades today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-18T18:19:08.710Z",
-      "type": "INFO",
-      "msg": "Screener raw — gainers 50, actives 50, kept 40",
-      "detail": "RGTI, IONQ, QNT, IQMX, BB, CCL, WULF, CRWV, LEGN, RIVN"
-    },
-    {
-      "time": "2026-12-18T18:19:08.710Z",
-      "type": "INFO",
-      "msg": "Scanning 39 candidates",
-      "detail": "40 screener + 0 watchlist"
-    },
-    {
-      "time": "2026-12-18T18:19:23.398Z",
-      "type": "INFO",
-      "msg": "Rejections (39)",
-      "detail": "RGTI: price $12.65 < $15  •  IONQ: relVol 0.8× < 2× (todayVol 23.7M)  •  QNT: relVol 0.8× < 2× (todayVol 3.2M)  •  BB: price $12.60 < $15  •  CCL: relVol 1.8× < 2× (todayVol 29.8M)  •  WULF: price $11.03 < $15  •  CRWV: relVol 0.6× < 2× (todayVol 34.6M)  •  LEGN: relVol 1.6× < 2× (todayVol 5.4M)  •  RIVN: price $12.48 < $15  •  ATEN: relVol 1.0× < 2× (todayVol 1.8M)  •  NTSK: relVol 0.8× < 2× (todayVol 9.5M)  •  CORZ: price $11.99 < $15"
-    },
     {
       "time": "2026-12-18T18:19:23.398Z",
       "type": "INFO",
@@ -1271,11 +1247,33 @@
       "type": "INFO",
       "msg": "Market closed or outside hours — no new entries",
       "detail": ""
+    },
+    {
+      "time": "2026-12-24T19:21:33.155Z",
+      "type": "INFO",
+      "msg": "New trading day — counter reset",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-24T19:21:33.305Z",
+      "type": "INFO",
+      "msg": "Account: $99805.52 | 0 positions | 0 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-24T19:21:33.352Z",
+      "type": "INFO",
+      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-24T19:21:33.587Z",
+      "type": "INFO",
+      "msg": "Market closed or outside hours — no new entries",
+      "detail": ""
     }
   ],
-  "tradedToday": [
-    "MP"
-  ],
+  "tradedToday": [],
   "shortDailyTrades": 0,
   "shortTradedToday": []
 }
