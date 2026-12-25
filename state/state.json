@@ -70,26 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-25T19:40:59.751Z",
+  "lastRun": "2026-12-25T19:51:15.123Z",
   "log": [
-    {
-      "time": "2026-12-18T19:02:26.202Z",
-      "type": "INFO",
-      "msg": "Short rejections (20)",
-      "detail": "PRAX: avgVol 0.8M < 1M  •  BRVE: avgVol 0.7M < 1M  •  KOD: net up over ~5d ($118.65→$123.80) — no short into uptrend  •  MAAS: price $19.22 < $20 (short floor)  •  SNDK: net up over ~5d ($85.59→$90.32) — no short into uptrend  •  XENE: net up over ~5d ($41.32→$52.61) — no short into uptrend  •  MU: net up over ~5d ($756.75→$811.30) — no short into uptrend  •  KEP: price $9.80 < $20 (short floor)  •  LKNCY: gap -1.4% > -4% (not gapping down enough)  •  CELC: avgVol 0.9M < 1M  •  AAOI: net up over ~5d ($34.99→$35.37) — no short into uptrend  •  BEAM: relVol 0.4× < 2.5× (todayVol 0.8M)"
-    },
-    {
-      "time": "2026-12-18T19:02:26.202Z",
-      "type": "INFO",
-      "msg": "No short signals meeting criteria",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-18T19:12:44.959Z",
-      "type": "INFO",
-      "msg": "Account: $99768.67 | 1 positions | 1 trades today",
-      "detail": ""
-    },
     {
       "time": "2026-12-18T19:12:45.858Z",
       "type": "INFO",
@@ -1268,6 +1250,24 @@
     },
     {
       "time": "2026-12-25T19:40:59.751Z",
+      "type": "INFO",
+      "msg": "Market closed or outside hours — no new entries",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-25T19:51:14.956Z",
+      "type": "INFO",
+      "msg": "Account: $99805.52 | 0 positions | 0 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-25T19:51:14.970Z",
+      "type": "INFO",
+      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-25T19:51:15.123Z",
       "type": "INFO",
       "msg": "Market closed or outside hours — no new entries",
       "detail": ""
