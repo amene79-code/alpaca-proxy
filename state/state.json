@@ -70,26 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-25T20:01:35.533Z",
+  "lastRun": "2026-12-25T20:11:51.511Z",
   "log": [
-    {
-      "time": "2026-12-18T19:12:59.852Z",
-      "type": "INFO",
-      "msg": "No signals meeting criteria",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-18T19:12:59.989Z",
-      "type": "INFO",
-      "msg": "Short screener — losers 50, kept 24",
-      "detail": "PRAX, BRVE, KOD, MAAS, SNDK, XENE, MU, LKNCY, AAOI, KEP"
-    },
-    {
-      "time": "2026-12-18T19:13:09.641Z",
-      "type": "INFO",
-      "msg": "Short rejections (24)",
-      "detail": "PRAX: avgVol 0.8M < 1M  •  BRVE: avgVol 0.7M < 1M  •  KOD: net up over ~5d ($118.65→$123.21) — no short into uptrend  •  MAAS: price $19.02 < $20 (short floor)  •  SNDK: net up over ~5d ($85.59→$89.57) — no short into uptrend  •  XENE: net up over ~5d ($41.32→$52.42) — no short into uptrend  •  MU: net up over ~5d ($756.75→$805.65) — no short into uptrend  •  LKNCY: gap -1.8% > -4% (not gapping down enough)  •  AAOI: net up over ~5d ($34.99→$35.08) — no short into uptrend  •  KEP: price $9.80 < $20 (short floor)  •  CELC: avgVol 0.9M < 1M  •  EQPT: price $17.22 < $20 (short floor)"
-    },
     {
       "time": "2026-12-18T19:13:09.641Z",
       "type": "INFO",
@@ -1268,6 +1250,24 @@
     },
     {
       "time": "2026-12-25T20:01:35.533Z",
+      "type": "INFO",
+      "msg": "Market closed or outside hours — no new entries",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-25T20:11:51.303Z",
+      "type": "INFO",
+      "msg": "Account: $99805.52 | 0 positions | 0 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-25T20:11:51.336Z",
+      "type": "INFO",
+      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-25T20:11:51.511Z",
       "type": "INFO",
       "msg": "Market closed or outside hours — no new entries",
       "detail": ""
