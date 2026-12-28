@@ -1,7 +1,7 @@
 {
   "trailingStops": {},
   "dailyTrades": 0,
-  "dailyDate": "2026-12-25",
+  "dailyDate": "2026-12-28",
   "openPositions": [
     "FIVE",
     "NVDA",
@@ -70,32 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-25T23:27:14.141Z",
+  "lastRun": "2026-12-28T23:10:19.643Z",
   "log": [
-    {
-      "time": "2026-12-18T19:23:45.379Z",
-      "type": "INFO",
-      "msg": "Short screener — losers 50, kept 25",
-      "detail": "PRAX, BRVE, KOD, SNDK, XENE, MU, AAOI, LKNCY, TRAX, CELC"
-    },
-    {
-      "time": "2026-12-18T19:23:53.600Z",
-      "type": "INFO",
-      "msg": "Short rejections (25)",
-      "detail": "PRAX: avgVol 0.8M < 1M  •  BRVE: avgVol 0.7M < 1M  •  KOD: net up over ~5d ($118.65→$122.68) — no short into uptrend  •  SNDK: net up over ~5d ($85.59→$89.40) — no short into uptrend  •  XENE: net up over ~5d ($41.32→$52.32) — no short into uptrend  •  MU: net up over ~5d ($756.75→$801.61) — no short into uptrend  •  AAOI: relVol 0.6× < 2.5× (todayVol 6.7M)  •  LKNCY: gap -1.8% > -4% (not gapping down enough)  •  TRAX: avgVol 0.7M < 1M  •  CELC: avgVol 0.9M < 1M  •  MAAS: price $19.50 < $20 (short floor)  •  KEP: price $9.80 < $20 (short floor)"
-    },
-    {
-      "time": "2026-12-18T19:23:53.600Z",
-      "type": "INFO",
-      "msg": "No short signals meeting criteria",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-18T19:34:29.618Z",
-      "type": "INFO",
-      "msg": "Account: $99794.41 | 1 positions | 1 trades today",
-      "detail": ""
-    },
     {
       "time": "2026-12-18T19:34:30.906Z",
       "type": "INFO",
@@ -1268,6 +1244,30 @@
     },
     {
       "time": "2026-12-25T23:27:14.140Z",
+      "type": "INFO",
+      "msg": "Market closed or outside hours — no new entries",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-28T23:10:19.446Z",
+      "type": "INFO",
+      "msg": "New trading day — counter reset",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-28T23:10:19.512Z",
+      "type": "INFO",
+      "msg": "Account: $99805.52 | 0 positions | 0 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-28T23:10:19.521Z",
+      "type": "INFO",
+      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-28T23:10:19.643Z",
       "type": "INFO",
       "msg": "Market closed or outside hours — no new entries",
       "detail": ""
