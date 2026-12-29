@@ -1,7 +1,7 @@
 {
   "trailingStops": {},
   "dailyTrades": 0,
-  "dailyDate": "2026-12-28",
+  "dailyDate": "2026-12-29",
   "openPositions": [
     "FIVE",
     "NVDA",
@@ -70,32 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-28T23:20:31.577Z",
+  "lastRun": "2026-12-29T20:35:56.110Z",
   "log": [
-    {
-      "time": "2026-12-18T19:34:42.090Z",
-      "type": "INFO",
-      "msg": "No signals meeting criteria",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-18T19:34:42.184Z",
-      "type": "INFO",
-      "msg": "Short screener — losers 50, kept 26",
-      "detail": "BRVE, PRAX, KOD, SNDK, XENE, MU, TRAX, CELC, AAOI, MAAS"
-    },
-    {
-      "time": "2026-12-18T19:34:49.723Z",
-      "type": "INFO",
-      "msg": "Short rejections (26)",
-      "detail": "BRVE: avgVol 0.7M < 1M  •  PRAX: avgVol 0.8M < 1M  •  KOD: net up over ~5d ($118.65→$122.62) — no short into uptrend  •  SNDK: net up over ~5d ($85.59→$89.44) — no short into uptrend  •  XENE: net up over ~5d ($41.32→$52.14) — no short into uptrend  •  MU: net up over ~5d ($756.75→$801.38) — no short into uptrend  •  TRAX: avgVol 0.7M < 1M  •  CELC: avgVol 0.9M < 1M  •  AAOI: net up over ~5d ($34.99→$35.00) — no short into uptrend  •  MAAS: price $19.45 < $20 (short floor)  •  LKNCY: gap -1.7% > -4% (not gapping down enough)  •  BEAM: relVol 0.5× < 2.5× (todayVol 0.9M)"
-    },
-    {
-      "time": "2026-12-18T19:34:49.723Z",
-      "type": "INFO",
-      "msg": "No short signals meeting criteria",
-      "detail": ""
-    },
     {
       "time": "2026-12-18T19:45:31.673Z",
       "type": "INFO",
@@ -1270,6 +1246,30 @@
       "time": "2026-12-28T23:20:31.576Z",
       "type": "INFO",
       "msg": "Market closed or outside hours — no new entries",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-29T20:35:55.607Z",
+      "type": "INFO",
+      "msg": "New trading day — counter reset",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-29T20:35:55.669Z",
+      "type": "INFO",
+      "msg": "Account: $99805.52 | 0 positions | 0 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-29T20:35:56.109Z",
+      "type": "INFO",
+      "msg": "EOD review (25 min to close) — cutting weak positions",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-29T20:35:56.110Z",
+      "type": "INFO",
+      "msg": "Skip new entries — last 30 min",
       "detail": ""
     }
   ],
