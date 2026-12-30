@@ -70,56 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-30T01:34:39.578Z",
+  "lastRun": "2026-12-30T20:01:13.186Z",
   "log": [
-    {
-      "time": "2026-12-18T19:45:46.017Z",
-      "type": "INFO",
-      "msg": "Short screener — losers 50, kept 26",
-      "detail": "BRVE, PRAX, KOD, XENE, SNDK, MU, CELC, LKNCY, RCUS, AAOI"
-    },
-    {
-      "time": "2026-12-18T19:45:54.629Z",
-      "type": "INFO",
-      "msg": "Short rejections (26)",
-      "detail": "BRVE: avgVol 0.7M < 1M  •  PRAX: avgVol 0.8M < 1M  •  KOD: net up over ~5d ($118.65→$122.64) — no short into uptrend  •  XENE: net up over ~5d ($41.32→$52.15) — no short into uptrend  •  SNDK: net up over ~5d ($85.59→$89.72) — no short into uptrend  •  MU: net up over ~5d ($756.75→$803.61) — no short into uptrend  •  CELC: avgVol 0.9M < 1M  •  LKNCY: gap -2.0% > -4% (not gapping down enough)  •  RCUS: price $16.15 < $20 (short floor)  •  AAOI: net up over ~5d ($34.99→$35.05) — no short into uptrend  •  KEP: price $9.81 < $20 (short floor)  •  BEAM: relVol 0.5× < 2.5× (todayVol 0.9M)"
-    },
-    {
-      "time": "2026-12-18T19:45:54.630Z",
-      "type": "INFO",
-      "msg": "No short signals meeting criteria",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-18T21:42:41.867Z",
-      "type": "INFO",
-      "msg": "Account: $99831.53 | 0 positions | 1 trades today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-18T21:42:41.940Z",
-      "type": "INFO",
-      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-18T21:42:42.659Z",
-      "type": "INFO",
-      "msg": "Market closed or outside hours — no new entries",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-21T21:25:16.364Z",
-      "type": "INFO",
-      "msg": "New trading day — counter reset",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-21T21:25:16.469Z",
-      "type": "INFO",
-      "msg": "Account: $99831.45 | 0 positions | 0 trades today",
-      "detail": ""
-    },
     {
       "time": "2026-12-21T21:25:16.479Z",
       "type": "INFO",
@@ -1270,6 +1222,54 @@
       "time": "2026-12-30T01:34:39.577Z",
       "type": "INFO",
       "msg": "Market closed or outside hours — no new entries",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-30T20:00:47.941Z",
+      "type": "INFO",
+      "msg": "Account: $99805.52 | 0 positions | 0 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-30T20:00:48.903Z",
+      "type": "INFO",
+      "msg": "Screener raw — gainers 34, actives 50, kept 20",
+      "detail": "BB, AVPT, S, IONQ, RGC, RBRK, NTSK, FSLY, ANT, AAL"
+    },
+    {
+      "time": "2026-12-30T20:00:48.903Z",
+      "type": "INFO",
+      "msg": "Scanning 20 candidates",
+      "detail": "20 screener + 0 watchlist"
+    },
+    {
+      "time": "2026-12-30T20:00:57.092Z",
+      "type": "INFO",
+      "msg": "Rejections (20)",
+      "detail": "BB: price $14.31 < $15  •  AVPT: ATR 0.49% < 0.5%  •  S: relVol 1.7× < 2× (todayVol 24.7M)  •  IONQ: relVol 1.5× < 2× (todayVol 52.1M)  •  RGC: price $5.10 < $15  •  RBRK: relVol 1.4× < 2× (todayVol 5.8M)  •  NTSK: relVol 0.8× < 2× (todayVol 9.9M)  •  FSLY: relVol 0.9× < 2× (todayVol 3.4M)  •  ANT: gap 1.1% < 4% (price $151.94 vs priorClose $150.34)  •  AAL: price $12.42 < $15  •  SNAP: price $5.80 < $15  •  PLTR: gap 0.6% < 4% (price $209.71 vs priorClose $208.53)"
+    },
+    {
+      "time": "2026-12-30T20:00:57.093Z",
+      "type": "INFO",
+      "msg": "No signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-30T20:00:57.274Z",
+      "type": "INFO",
+      "msg": "Short screener — losers 50, kept 40",
+      "detail": "MAAS, AGLT, USAR, PLBL, ASTS, HUT, WULF, COAG, IREN, ELVN"
+    },
+    {
+      "time": "2026-12-30T20:01:13.186Z",
+      "type": "INFO",
+      "msg": "Short rejections (40)",
+      "detail": "MAAS: price $10.58 < $20 (short floor)  •  AGLT: price $13.18 < $20 (short floor)  •  USAR: price $6.55 < $20 (short floor)  •  PLBL: price $6.06 < $20 (short floor)  •  ASTS: relVol 0.8× < 2.5× (todayVol 12.9M)  •  HUT: relVol 0.6× < 2.5× (todayVol 2.3M)  •  WULF: price $9.82 < $20 (short floor)  •  COAG: avgVol 0.4M < 1M  •  IREN: price $13.11 < $20 (short floor)  •  ELVN: avgVol 0.9M < 1M  •  CIFR: price $6.37 < $20 (short floor)  •  FIGS: relVol 0.7× < 2.5× (todayVol 1.9M)"
+    },
+    {
+      "time": "2026-12-30T20:01:13.186Z",
+      "type": "INFO",
+      "msg": "No short signals meeting criteria",
       "detail": ""
     }
   ],
