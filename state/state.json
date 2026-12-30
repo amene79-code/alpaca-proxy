@@ -70,56 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-30T20:01:13.186Z",
+  "lastRun": "2026-12-30T20:11:59.986Z",
   "log": [
-    {
-      "time": "2026-12-21T21:25:16.479Z",
-      "type": "INFO",
-      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-21T21:25:16.601Z",
-      "type": "INFO",
-      "msg": "Market closed or outside hours — no new entries",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-21T21:35:32.446Z",
-      "type": "INFO",
-      "msg": "Account: $99831.45 | 0 positions | 0 trades today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-21T21:35:32.471Z",
-      "type": "INFO",
-      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-21T21:35:32.619Z",
-      "type": "INFO",
-      "msg": "Market closed or outside hours — no new entries",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-22T19:47:29.443Z",
-      "type": "INFO",
-      "msg": "New trading day — counter reset",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-22T19:47:29.638Z",
-      "type": "INFO",
-      "msg": "Account: $99831.45 | 0 positions | 0 trades today",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-22T19:47:30.501Z",
-      "type": "INFO",
-      "msg": "Screener raw — gainers 38, actives 50, kept 26",
-      "detail": "MP, USAR, DAO, IQMX, KBR, BEKE, GRAB, NU, T, NFLX"
-    },
     {
       "time": "2026-12-22T19:47:30.501Z",
       "type": "INFO",
@@ -1268,6 +1220,54 @@
     },
     {
       "time": "2026-12-30T20:01:13.186Z",
+      "type": "INFO",
+      "msg": "No short signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-30T20:11:40.107Z",
+      "type": "INFO",
+      "msg": "Account: $99805.52 | 0 positions | 0 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-30T20:11:40.950Z",
+      "type": "INFO",
+      "msg": "Screener raw — gainers 24, actives 50, kept 20",
+      "detail": "BB, RGC, AVPT, IONQ, S, SNAP, RBRK, NTSK, FSLY, ANT"
+    },
+    {
+      "time": "2026-12-30T20:11:40.950Z",
+      "type": "INFO",
+      "msg": "Scanning 20 candidates",
+      "detail": "20 screener + 0 watchlist"
+    },
+    {
+      "time": "2026-12-30T20:11:47.625Z",
+      "type": "INFO",
+      "msg": "Rejections (20)",
+      "detail": "BB: price $14.27 < $15  •  RGC: price $5.26 < $15  •  AVPT: ATR 0.48% < 0.5%  •  IONQ: relVol 1.5× < 2× (todayVol 53.2M)  •  S: relVol 1.7× < 2× (todayVol 25.4M)  •  SNAP: price $5.82 < $15  •  RBRK: relVol 1.4× < 2× (todayVol 6.0M)  •  NTSK: relVol 0.8× < 2× (todayVol 10.1M)  •  FSLY: relVol 0.9× < 2× (todayVol 3.4M)  •  ANT: gap 1.4% < 4% (price $152.50 vs priorClose $150.34)  •  AAL: price $12.43 < $15  •  PLTR: gap 0.8% < 4% (price $210.30 vs priorClose $208.53)"
+    },
+    {
+      "time": "2026-12-30T20:11:47.625Z",
+      "type": "INFO",
+      "msg": "No signals meeting criteria",
+      "detail": ""
+    },
+    {
+      "time": "2026-12-30T20:11:47.735Z",
+      "type": "INFO",
+      "msg": "Short screener — losers 50, kept 40",
+      "detail": "MAAS, AGLT, USAR, ELVN, PLBL, WULF, COAG, HUT, IREN, CIFR"
+    },
+    {
+      "time": "2026-12-30T20:11:59.985Z",
+      "type": "INFO",
+      "msg": "Short rejections (40)",
+      "detail": "MAAS: price $10.59 < $20 (short floor)  •  AGLT: price $13.28 < $20 (short floor)  •  USAR: price $6.58 < $20 (short floor)  •  ELVN: avgVol 0.9M < 1M  •  PLBL: price $6.13 < $20 (short floor)  •  WULF: price $9.81 < $20 (short floor)  •  COAG: avgVol 0.4M < 1M  •  HUT: relVol 0.6× < 2.5× (todayVol 2.4M)  •  IREN: price $13.10 < $20 (short floor)  •  CIFR: price $6.36 < $20 (short floor)  •  ASTS: relVol 0.8× < 2.5× (todayVol 13.2M)  •  ETSY: relVol 0.7× < 2.5× (todayVol 1.7M)"
+    },
+    {
+      "time": "2026-12-30T20:11:59.986Z",
       "type": "INFO",
       "msg": "No short signals meeting criteria",
       "detail": ""
