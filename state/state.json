@@ -1,7 +1,7 @@
 {
   "trailingStops": {},
   "dailyTrades": 0,
-  "dailyDate": "2026-12-31",
+  "dailyDate": "2027-01-01",
   "openPositions": [
     "FIVE",
     "NVDA",
@@ -70,32 +70,8 @@
     "NRIX",
     "NRIX"
   ],
-  "lastRun": "2026-12-31T20:33:22.281Z",
+  "lastRun": "2027-01-01T01:29:49.075Z",
   "log": [
-    {
-      "time": "2026-12-22T20:09:02.017Z",
-      "type": "INFO",
-      "msg": "Short screener — losers 50, kept 40",
-      "detail": "AXTI, LEGN, COHR, CDNS, SNPS, CAMT, CBRS, IREN, IONQ, QBTS"
-    },
-    {
-      "time": "2026-12-22T20:09:13.623Z",
-      "type": "INFO",
-      "msg": "Short rejections (40)",
-      "detail": "AXTI: net up over ~5d ($31.68→$34.64) — no short into uptrend  •  LEGN: price $16.76 < $20 (short floor)  •  COHR: relVol 1.3× < 2.5× (todayVol 9.7M)  •  CDNS: relVol 0.9× < 2.5× (todayVol 2.3M)  •  SNPS: relVol 0.9× < 2.5× (todayVol 1.9M)  •  CAMT: avgVol 0.6M < 1M  •  CBRS: net up over ~5d ($108.97→$127.78) — no short into uptrend  •  IREN: price $12.22 < $20 (short floor)  •  IONQ: net up over ~5d ($29.76→$32.80) — no short into uptrend  •  QBTS: price $9.51 < $20 (short floor)  •  RGTI: price $11.59 < $20 (short floor)  •  INFQ: price $9.48 < $20 (short floor)"
-    },
-    {
-      "time": "2026-12-22T20:09:13.623Z",
-      "type": "INFO",
-      "msg": "No short signals meeting criteria",
-      "detail": ""
-    },
-    {
-      "time": "2026-12-22T20:19:33.908Z",
-      "type": "INFO",
-      "msg": "Account: $99818.15 | 0 positions | 1 trades today",
-      "detail": ""
-    },
     {
       "time": "2026-12-22T20:19:35.185Z",
       "type": "INFO",
@@ -1270,6 +1246,30 @@
       "time": "2026-12-31T20:33:22.280Z",
       "type": "INFO",
       "msg": "Skip new entries — last 30 min",
+      "detail": ""
+    },
+    {
+      "time": "2027-01-01T01:29:48.852Z",
+      "type": "INFO",
+      "msg": "New trading day — counter reset",
+      "detail": ""
+    },
+    {
+      "time": "2027-01-01T01:29:48.920Z",
+      "type": "INFO",
+      "msg": "Account: $99805.52 | 0 positions | 0 trades today",
+      "detail": ""
+    },
+    {
+      "time": "2027-01-01T01:29:48.935Z",
+      "type": "INFO",
+      "msg": "🛌 Market closed today (holiday/weekend per Alpaca clock) — will manage positions only, no scan or new entries.",
+      "detail": ""
+    },
+    {
+      "time": "2027-01-01T01:29:49.075Z",
+      "type": "INFO",
+      "msg": "Market closed or outside hours — no new entries",
       "detail": ""
     }
   ],
